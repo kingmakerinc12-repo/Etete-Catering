@@ -1,0 +1,216 @@
+{
+  "company": {
+    "phoneDisplay": "+251 11 000 0000",
+    "phoneHref": "tel:+251110000000",
+    "email": "info@etetecatering.et",
+    "hqAddressEn": "[Headquarters Street Address], Addis Ababa, Ethiopia",
+    "hqAddressAm": "[የዋና መሥሪያ ቤት አድራሻ]፣ አዲስ አበባ፣ ኢትዮጵያ",
+    "hoursEn": "Daily: 6:30 AM – 8:30 PM",
+    "hoursAm": "በየቀኑ፡ ከጠዋቱ 12:30 – ምሽቱ 2:30"
+  },
+  "assets": {
+    "logo": "assets/images/logo.jpg",
+    "heroImage": "assets/images/hero-placeholder.svg",
+    "aboutImage": "assets/images/kitchen-placeholder.svg"
+  },
+  "sampleMenu": [
+    {
+      "id": "meal-combo",
+      "nameEn": "Daily Traditional Hot Meal Combo",
+      "nameAm": "የዕለት ባህላዊ የምሳ ምግብ",
+      "priceEn": "[Price] ETB",
+      "priceAm": "[ዋጋ] ብር"
+    },
+    {
+      "id": "injera-pack",
+      "nameEn": "Fresh Teff Injera (Pack)",
+      "nameAm": "ትኩስ የጤፍ እንጀራ (ጥቅል)",
+      "priceEn": "[Price] ETB",
+      "priceAm": "[ዋጋ] ብር"
+    },
+    {
+      "id": "bread-loaf",
+      "nameEn": "Freshly Baked Bakery Loaf",
+      "nameAm": "ትኩስ የዳቦ ሎፍ",
+      "priceEn": "[Price] ETB",
+      "priceAm": "[ዋጋ] ብር"
+    },
+    {
+      "id": "group-box",
+      "nameEn": "Workforce / Group Lunch Package",
+      "nameAm": "የሰራተኞች እና የቡድን የምሳ ጥቅል",
+      "priceEn": "Custom Quote",
+      "priceAm": "በትዕዛዝ ዋጋ"
+    }
+  ],
+  "outlets": [
+    {
+      "id": "bole-medhanialem",
+      "city": "addis",
+      "nameEn": "Bole Medhanialem Outlet",
+      "nameAm": "ቦሌ መድኃኒዓለም ቅርንጫፍ",
+      "neighborhoodEn": "Bole Sub-City",
+      "neighborhoodAm": "ቦሌ ክፍለ ከተማ",
+      "hoursEn": "7:00 AM – 8:00 PM",
+      "hoursAm": "1:00 – 2:00",
+      "lat": 8.9974,
+      "lng": 38.7868
+    },
+    {
+      "id": "megenagna-square",
+      "city": "addis",
+      "nameEn": "Megenagna Square Outlet",
+      "nameAm": "መገናኛ አደባባይ ቅርንጫፍ",
+      "neighborhoodEn": "Yeka Sub-City",
+      "neighborhoodAm": "የካ ክፍለ ከተማ",
+      "hoursEn": "7:00 AM – 8:30 PM",
+      "hoursAm": "1:00 – 2:30",
+      "lat": 9.0205,
+      "lng": 38.8024
+    },
+    {
+      "id": "piassa-arada",
+      "city": "addis",
+      "nameEn": "Piassa Arada Outlet",
+      "nameAm": "ፒያሳ አራዳ ቅርንጫፍ",
+      "neighborhoodEn": "Arada Sub-City",
+      "neighborhoodAm": "አራዳ ክፍለ ከተማ",
+      "hoursEn": "6:30 AM – 8:00 PM",
+      "hoursAm": "12:30 – 2:00",
+      "lat": 9.0331,
+      "lng": 38.7501
+    },
+    {
+      "id": "mexico-square",
+      "city": "addis",
+      "nameEn": "Mexico Square Outlet",
+      "nameAm": "ሜክሲኮ አደባባይ ቅርንጫፍ",
+      "neighborhoodEn": "Lideta Sub-City",
+      "neighborhoodAm": "ልደታ ክፍለ ከተማ",
+      "hoursEn": "7:00 AM – 8:00 PM",
+      "hoursAm": "1:00 – 2:00",
+      "lat": 9.0102,
+      "lng": 38.7445
+    },
+    {
+      "id": "kazanchis",
+      "city": "addis",
+      "nameEn": "Kazanchis Outlet",
+      "nameAm": "ካዛንቺስ ቅርንጫፍ",
+      "neighborhoodEn": "Kirkos Sub-City",
+      "neighborhoodAm": "ቂርቆስ ክፍለ ከተማ",
+      "hoursEn": "7:00 AM – 8:00 PM",
+      "hoursAm": "1:00 – 2:00",
+      "lat": 9.0168,
+      "lng": 38.7689
+    },
+    {
+      "id": "cmc-michael",
+      "city": "addis",
+      "nameEn": "CMC Michael Outlet",
+      "nameAm": "ሲኤምሲ ሚካኤል ቅርንጫፍ",
+      "neighborhoodEn": "Lemi Kura Sub-City",
+      "neighborhoodAm": "ለሚ ኩራ ክፍለ ከተማ",
+      "hoursEn": "7:00 AM – 8:30 PM",
+      "hoursAm": "1:00 – 2:30",
+      "lat": 9.0238,
+      "lng": 38.8427
+    },
+    {
+      "id": "saris-abo",
+      "city": "addis",
+      "nameEn": "Saris Abo Outlet",
+      "nameAm": "ሳሪስ አቦ ቅርንጫፍ",
+      "neighborhoodEn": "Nifas Silk-Lafto",
+      "neighborhoodAm": "ንፋስ ስልክ ላፍቶ",
+      "hoursEn": "6:30 AM – 8:00 PM",
+      "hoursAm": "12:30 – 2:00",
+      "lat": 8.9574,
+      "lng": 38.7634
+    },
+    {
+      "id": "gerji-imperial",
+      "city": "addis",
+      "nameEn": "Gerji Imperial Outlet",
+      "nameAm": "ገርጂ ኢምፔሪያል ቅርንጫፍ",
+      "neighborhoodEn": "Bole Sub-City",
+      "neighborhoodAm": "ቦሌ ክፍለ ከተማ",
+      "hoursEn": "7:00 AM – 8:00 PM",
+      "hoursAm": "1:00 – 2:00",
+      "lat": 9.0061,
+      "lng": 38.8091
+    },
+    {
+      "id": "jemo-1",
+      "city": "addis",
+      "nameEn": "Jemo 1 Outlet",
+      "nameAm": "ጀሞ 1 ቅርንጫፍ",
+      "neighborhoodEn": "Nifas Silk-Lafto",
+      "neighborhoodAm": "ንፋስ ስልክ ላፍቶ",
+      "hoursEn": "6:30 AM – 8:30 PM",
+      "hoursAm": "12:30 – 2:30",
+      "lat": 8.9602,
+      "lng": 38.7096
+    },
+    {
+      "id": "kaliti-total",
+      "city": "addis",
+      "nameEn": "Kaliti Total Outlet",
+      "nameAm": "ቃሊቲ ቶታል ቅርንጫፍ",
+      "neighborhoodEn": "Akaki Kaliti",
+      "neighborhoodAm": "አቃቂ ቃሊቲ",
+      "hoursEn": "6:30 AM – 8:00 PM",
+      "hoursAm": "12:30 – 2:00",
+      "lat": 8.9125,
+      "lng": 38.7685
+    },
+    {
+      "id": "adama-franko",
+      "city": "adama",
+      "nameEn": "Adama Franko Outlet",
+      "nameAm": "አዳማ ፍራንኮ ቅርንጫፍ",
+      "neighborhoodEn": "Franko Roundabout",
+      "neighborhoodAm": "ፍራንኮ አደባባይ",
+      "hoursEn": "6:30 AM – 8:00 PM",
+      "hoursAm": "12:30 – 2:00",
+      "lat": 8.5414,
+      "lng": 39.2686
+    },
+    {
+      "id": "adama-posta-bet",
+      "city": "adama",
+      "nameEn": "Adama Posta Bet Outlet",
+      "nameAm": "አዳማ ፖስታ ቤት ቅርንጫፍ",
+      "neighborhoodEn": "Posta Bet Center",
+      "neighborhoodAm": "ፖስታ ቤት ማዕከል",
+      "hoursEn": "7:00 AM – 8:00 PM",
+      "hoursAm": "1:00 – 2:00",
+      "lat": 8.5446,
+      "lng": 39.2695
+    },
+    {
+      "id": "adama-bole",
+      "city": "adama",
+      "nameEn": "Adama Bole Outlet",
+      "nameAm": "አዳማ ቦሌ ቅርንጫፍ",
+      "neighborhoodEn": "Bole Kebele",
+      "neighborhoodAm": "ቦሌ ቀበሌ",
+      "hoursEn": "7:00 AM – 8:00 PM",
+      "hoursAm": "1:00 – 2:00",
+      "lat": 8.5542,
+      "lng": 39.2791
+    },
+    {
+      "id": "adama-mebrat-hayl",
+      "city": "adama",
+      "nameEn": "Adama Mebrat Hayl Outlet",
+      "nameAm": "አዳማ መብራት ኃይል ቅርንጫፍ",
+      "neighborhoodEn": "Mebrat Hayl Area",
+      "neighborhoodAm": "መብራት ኃይል አካባቢ",
+      "hoursEn": "7:00 AM – 8:00 PM",
+      "hoursAm": "1:00 – 2:00",
+      "lat": 8.5321,
+      "lng": 39.2634
+    }
+  ]
+}
