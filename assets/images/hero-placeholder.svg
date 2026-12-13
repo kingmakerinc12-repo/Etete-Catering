@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Fresh daily meals, injera, and bread illustration">
+  <rect width="800" height="600" fill="#F6F2E6"/>
+  <rect x="24" y="24" width="752" height="552" rx="16" fill="#FFFFFF" stroke="#DDD3C6" stroke-width="2" stroke-dasharray="8 6"/>
+  <!-- Decorative subtle radial accent influenced by logo colors -->
+  <circle cx="400" cy="270" r="154" fill="#E9F1C4"/>
+  <circle cx="400" cy="270" r="126" fill="#A8C632" opacity="0.35"/>
+  <!-- Stylized Injera & Meal Platter -->
+  <circle cx="400" cy="270" r="98" fill="#FFFFFF" stroke="#8E1C1C" stroke-width="5"/>
+  <circle cx="400" cy="270" r="82" fill="#EFEAD8" stroke="#DDD3C6" stroke-width="2"/>
+  <circle cx="372" cy="248" r="24" fill="#8E1C1C"/>
+  <circle cx="428" cy="248" r="22" fill="#AD2626"/>
+  <circle cx="400" cy="298" r="26" fill="#554743"/>
+  <circle cx="364" cy="292" r="14" fill="#4D610C"/>
+  <circle cx="436" cy="292" r="14" fill="#A8C632"/>
+  <!-- Bread loaf accent -->
+  <rect x="206" y="340" width="112" height="52" rx="26" fill="#8E1C1C"/>
+  <path d="M232 352l14 26M262 352l14 26M292 352l10 20" stroke="#FCF9F4" stroke-width="3" stroke-linecap="round"/>
+  <!-- Caption badge -->
+  <rect x="200" y="454" width="400" height="44" rx="22" fill="#E9F1C4" stroke="#A8C632" stroke-width="1.5"/>
+  <text x="400" y="482" text-anchor="middle" font-family="'Noto Sans', sans-serif" font-size="16" font-weight="600" fill="#334106">Fresh Daily Meals • Injera • Baked Bread</text>
+</svg>

@@ -1,0 +1,142 @@
+{
+  "meta": {
+    "title": "Etete Catering — Daily Meals, Fresh Injera & Bread"
+  },
+  "a11y": {
+    "skipToMain": "Skip to main content",
+    "primaryNav": "Primary navigation",
+    "mobileNav": "Mobile navigation",
+    "langSwitcher": "Language switcher",
+    "openMenu": "Open navigation menu",
+    "closeMenu": "Close navigation menu",
+    "filterGroup": "Addis Ababa outlets"
+  },
+  "brand": {
+    "name": "Etete Catering",
+    "logoAlt": "Etete Catering logo"
+  },
+  "nav": {
+    "dailyMeals": "Daily Meals",
+    "ourStaples": "Our Staples",
+    "locations": "Locations",
+    "contact": "Contact",
+    "cta": "Find an Outlet"
+  },
+  "hero": {
+    "headline": "Fresh, hygienic, and affordable daily Ethiopian meals.",
+    "intro": "Etete Catering prepares clean, nutritious lunches, fresh injera, and warm bread every day for workers, families, and students. Visit any of our 10 neighborhood outlets across Addis Ababa or inquire for group catering.",
+    "ctaPrimary": "Explore Menu",
+    "ctaSecondary": "Find Nearest Outlet",
+    "imageAlt": "Fresh daily Ethiopian meals, injera, and baked bread prepared by Etete Catering"
+  },
+  "about": {
+    "title": "Who We Are",
+    "p1": "Etete Catering is a modern Ethiopian catering and food production company committed to making safe, nutritious, and culturally authentic meals accessible every day across Addis Ababa.",
+    "p2": "Backed by a dedicated culinary, food-safety, and logistics team, we bring dependable daily staples closer to where everyday customers live and work.",
+    "imageAlt": "Etete Catering central automated kitchen and retail outlet",
+    "metrics": {
+      "mealsValue": "20,000+",
+      "mealsLabel": "Daily Meals",
+      "injeraValue": "20,000",
+      "injeraLabel": "Daily Injera",
+      "breadValue": "6,000",
+      "breadLabel": "Daily Bread Loaves",
+      "outletsValue": "10",
+      "outletsLabel": "Retail Outlets"
+    }
+  },
+  "offerings": {
+    "title": "What We Do",
+    "subtitle": "Daily production and distribution of fresh hot meals, authentic injera, freshly baked bread, and custom group catering.",
+    "inquireLink": "Inquire now",
+    "card1": {
+      "title": "Daily Hot Meals",
+      "desc": "Nutritious, balanced traditional and everyday dishes prepared fresh and packed cleanly for daily pickup."
+    },
+    "card2": {
+      "title": "Fresh Injera",
+      "desc": "Authentic, continuously baked teff injera produced hygienically and restocked throughout the day."
+    },
+    "card3": {
+      "title": "Freshly Baked Bread",
+      "desc": "High-volume commercial bakery loaves and rolls baked fresh every morning for breakfast and retail."
+    },
+    "card4": {
+      "title": "Group & Event Catering",
+      "desc": "Reliable bulk meal delivery tailored for workplaces, institutions, events, and family gatherings."
+    },
+    "sampleMenuTitle": "Sample Daily Offerings",
+    "sampleMenuNote": "Prices and daily selections vary by outlet. Contact us for wholesale or recurring corporate meal plans."
+  },
+  "trust": {
+    "title": "What Makes Us Unique",
+    "subtitle": "Industrial-grade hygiene, uninterrupted cold-chain logistics, and zero-downtime kitchen power.",
+    "item1": {
+      "title": "Hands-Free Hygienic Prep",
+      "desc": "Automated washing, chopping, and cooking equipment minimizes manual contact across every production line.",
+      "proof": "Automated prep & cooking lines"
+    },
+    "item2": {
+      "title": "Cold-Chain & Thermal Control",
+      "desc": "Strict temperature control and dedicated fleet logistics keep ingredients safe and meals fresh from kitchen to outlet.",
+      "proof": "24 deep freezers • 24 temperature regulators • 4 food trucks • 400 insulated boxes"
+    },
+    "item3": {
+      "title": "Uninterrupted Reliability",
+      "desc": "Industrial backup power ensures our kitchens run continuously so daily meals, injera, and bread are never delayed.",
+      "proof": "550 KVA generator & 350 KW transformer"
+    }
+  },
+  "locations": {
+    "title": "Locations & Outlets",
+    "subtitle": "10 retail selling points across Addis Ababa for quick daily pickup.",
+    "filterAll": "All Addis Ababa Outlets (10)",
+    "searchLabel": "Search outlets by name or neighborhood",
+    "searchPlaceholder": "Search by outlet name or neighborhood...",
+    "cityAddis": "Addis Ababa",
+    "emptyState": "No outlets match your search. Clear the search box to view all Addis Ababa outlets.",
+    "selectedBadge": "Selected Outlet",
+    "hoursPrefix": "Hours:",
+    "directionsCta": "Open in Maps",
+    "inquireOutletCta": "Inquire About This Outlet",
+    "mapFrameTitle": "Map showing selected Etete Catering outlet location"
+  },
+  "contact": {
+    "title": "Contact & Catering Inquiries",
+    "subtitle": "Reach out for office lunch plans, event catering, bulk injera and bread orders, or customer feedback.",
+    "phoneLabel": "Phone",
+    "emailLabel": "Email",
+    "hqLabel": "Headquarters",
+    "hoursLabel": "Operating Hours",
+    "form": {
+      "nameLabel": "Full Name",
+      "namePlaceholder": "Enter your name",
+      "contactLabel": "Phone or Email",
+      "contactPlaceholder": "+251 9... or name@example.com",
+      "typeLabel": "Inquiry Type",
+      "types": {
+        "daily": "Daily Meals Inquiry",
+        "staples": "Bulk Injera & Bread Order",
+        "catering": "Group & Event Catering",
+        "feedback": "Outlet Feedback / General"
+      },
+      "messageLabel": "Message",
+      "messagePlaceholder": "Tell us your preferred outlet, estimated quantity, or event details...",
+      "submit": "Send Inquiry",
+      "errors": {
+        "nameRequired": "Please enter your name (at least 2 characters).",
+        "contactRequired": "Please enter a valid phone number or email address.",
+        "messageRequired": "Please enter a brief message (at least 10 characters)."
+      },
+      "successTitle": "Thank you — your inquiry has been recorded.",
+      "successBody": "Our team will review your request and follow up shortly. For urgent orders, please call us directly.",
+      "resetButton": "Send Another Inquiry"
+    }
+  },
+  "footer": {
+    "summary": "Clean, affordable daily Ethiopian meals, fresh injera, and bread across Addis Ababa.",
+    "quickLinksTitle": "Quick Links",
+    "contactTitle": "Hours & Contact",
+    "copyright": "© 2026 Etete Catering. All rights reserved."
+  }
+}

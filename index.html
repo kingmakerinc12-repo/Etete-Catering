@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Etete Catering — Fresh, hygienic, and affordable daily Ethiopian meals, fresh injera, bread, and catering across Addis Ababa.">
+  <title>Etete Catering — Daily Meals, Fresh Injera &amp; Bread</title>
+  <link rel="icon" type="image/jpeg" href="assets/images/logo.jpg">
+
+  <!-- Fonts: Noto Sans + Noto Sans Ethiopic + Material Symbols -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600;700&amp;family=Noto+Sans+Ethiopic:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@400;500;600&amp;display=block" rel="stylesheet">
+
+  <!-- Modular Stylesheets -->
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link" data-i18n="a11y.skipToMain">Skip to main content</a>
+
+  <div class="page-shell" id="top">
+
+    <!-- Sticky Global Header -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#top" class="brand-link">
+          <img id="header-logo" src="assets/images/logo.jpg" alt="Etete Catering logo" data-i18n-alt="brand.logoAlt" class="brand-logo" width="40" height="40">
+          <span class="type-title-md" data-i18n="brand.name">Etete Catering</span>
+        </a>
+
+        <nav class="desktop-nav" aria-label="Primary navigation" data-i18n-aria-label="a11y.primaryNav">
+          <a href="#daily-meals" class="nav-link type-label-md" data-i18n="nav.dailyMeals">Daily Meals</a>
+          <a href="#our-staples" class="nav-link type-label-md" data-i18n="nav.ourStaples">Our Staples</a>
+          <a href="#locations" class="nav-link type-label-md" data-i18n="nav.locations">Locations</a>
+          <a href="#contact" class="nav-link type-label-md" data-i18n="nav.contact">Contact</a>
+        </nav>
+
+        <div class="header-actions">
+          <div role="group" aria-label="Language switcher" data-i18n-aria-label="a11y.langSwitcher" class="lang-toggle">
+            <button type="button" id="lang-btn-en" class="lang-btn type-label-sm is-active" data-lang-switch="en" aria-pressed="true">EN</button>
+            <button type="button" id="lang-btn-am" class="lang-btn type-label-sm" data-lang-switch="am" aria-pressed="false">አማ</button>
+          </div>
+
+          <a href="#locations" class="btn btn--primary header-cta">
+            <span class="type-label-lg" data-i18n="nav.cta">Find an Outlet</span>
+          </a>
+
+          <button type="button" id="mobile-menu-toggle" class="btn-icon mobile-menu-btn" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-nav-drawer">
+            <span class="material-symbols-outlined" id="mobile-menu-icon" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <div id="mobile-nav-drawer" class="mobile-drawer" hidden>
+        <nav class="container mobile-drawer-nav" aria-label="Mobile navigation" data-i18n-aria-label="a11y.mobileNav">
+          <a href="#daily-meals" class="mobile-drawer-link type-label-lg" data-drawer-link data-i18n="nav.dailyMeals">Daily Meals</a>
+          <a href="#our-staples" class="mobile-drawer-link type-label-lg" data-drawer-link data-i18n="nav.ourStaples">Our Staples</a>
+          <a href="#locations" class="mobile-drawer-link type-label-lg" data-drawer-link data-i18n="nav.locations">Locations</a>
+          <a href="#contact" class="mobile-drawer-link type-label-lg" data-drawer-link data-i18n="nav.contact">Contact</a>
+          <div class="mobile-drawer-cta">
+            <a href="#locations" class="btn btn--primary btn--full" data-drawer-link>
+              <span class="type-label-lg" data-i18n="nav.cta">Find an Outlet</span>
+            </a>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content" class="main-content">
+
+      <!-- 1. Hero Section -->
+      <section class="hero-section section--surface">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <h1 class="type-display" data-i18n="hero.headline">Fresh, hygienic, and affordable daily Ethiopian meals.</h1>
+            <p class="type-body-lg text-muted" data-i18n="hero.intro">Etete Catering prepares clean, nutritious lunches, fresh injera, and warm bread every day for workers, families, and students. Visit any of our 10 neighborhood outlets across Addis Ababa or inquire for group catering.</p>
+
+            <div class="hero-actions">
+              <a href="#daily-meals" class="btn btn--primary">
+                <span class="type-label-lg" data-i18n="hero.ctaPrimary">Explore Menu</span>
+              </a>
+              <a href="#locations" class="btn btn--secondary">
+                <span class="type-label-lg" data-i18n="hero.ctaSecondary">Find Nearest Outlet</span>
+              </a>
+            </div>
+          </div>
+
+          <figure class="media-frame">
+            <img id="hero-visual" src="assets/images/hero-placeholder.svg" alt="Fresh daily Ethiopian meals, injera, and baked bread prepared by Etete Catering" data-i18n-alt="hero.imageAlt" width="800" height="600">
+          </figure>
+        </div>
+      </section>
+
+      <!-- 2. Who We Are & 4-Metric Scale Strip -->
+      <section id="about-us" class="section section--bordered section--lowest">
+        <div class="container section-stack">
+          <div class="grid-2 grid-2--center">
+            <div class="about-story">
+              <h2 class="type-headline-lg" data-i18n="about.title">Who We Are</h2>
+              <p class="type-body-md" data-i18n="about.p1">Etete Catering is a modern Ethiopian catering and food production company committed to making safe, nutritious, and culturally authentic meals accessible every day across Addis Ababa.</p>
+              <p class="type-body-md" data-i18n="about.p2">Backed by a dedicated culinary, food-safety, and logistics team, we bring dependable daily staples closer to where everyday customers live and work.</p>
+            </div>
+
+            <figure class="media-frame">
+              <img id="about-visual" src="assets/images/kitchen-placeholder.svg" alt="Etete Catering central automated kitchen and retail outlet" data-i18n-alt="about.imageAlt" loading="lazy" width="800" height="600">
+            </figure>
+          </div>
+
+          <!-- 4-Card Scale Strip (4-col desktop, 2x2 tablet, 1-col mobile) -->
+          <div class="grid-4" aria-label="Daily production capacity">
+            <div class="metric-card">
+              <span class="type-headline-md metric-value tabular-nums" data-i18n="about.metrics.mealsValue">20,000+</span>
+              <span class="type-label-md metric-label" data-i18n="about.metrics.mealsLabel">Daily Meals</span>
+            </div>
+            <div class="metric-card">
+              <span class="type-headline-md metric-value tabular-nums" data-i18n="about.metrics.injeraValue">20,000</span>
+              <span class="type-label-md metric-label" data-i18n="about.metrics.injeraLabel">Daily Injera</span>
+            </div>
+            <div class="metric-card">
+              <span class="type-headline-md metric-value tabular-nums" data-i18n="about.metrics.breadValue">6,000</span>
+              <span class="type-label-md metric-label" data-i18n="about.metrics.breadLabel">Daily Bread Loaves</span>
+            </div>
+            <div class="metric-card">
+              <span class="type-headline-md metric-value tabular-nums" data-i18n="about.metrics.outletsValue">10</span>
+              <span class="type-label-md metric-label" data-i18n="about.metrics.outletsLabel">Retail Outlets</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. What We Do (4-Card Offerings Grid + Sample Menu) -->
+      <section id="daily-meals" class="section section--bordered section--surface">
+        <div id="our-staples" class="container section-stack">
+          <div class="section-header">
+            <h2 class="type-headline-lg" data-i18n="offerings.title">What We Do</h2>
+            <p class="type-body-md text-muted" data-i18n="offerings.subtitle">Daily production and distribution of fresh hot meals, authentic injera, freshly baked bread, and custom group catering.</p>
+          </div>
+
+          <div class="grid-4">
+            <article class="offering-card">
+              <div class="offering-thumb" aria-hidden="true">
+                <span class="material-symbols-outlined">lunch_dining</span>
+              </div>
+              <div class="offering-body">
+                <h3 class="type-title-lg" data-i18n="offerings.card1.title">Daily Hot Meals</h3>
+                <p class="type-body-sm text-muted" data-i18n="offerings.card1.desc">Nutritious, balanced traditional and everyday dishes prepared fresh and packed cleanly for daily pickup.</p>
+                <a href="#contact" class="offering-link type-label-md" data-inquiry-preset="daily">
+                  <span data-i18n="offerings.inquireLink">Inquire now</span>
+                  <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+                </a>
+              </div>
+            </article>
+
+            <article class="offering-card">
+              <div class="offering-thumb" aria-hidden="true">
+                <span class="material-symbols-outlined">bakery_dining</span>
+              </div>
+              <div class="offering-body">
+                <h3 class="type-title-lg" data-i18n="offerings.card2.title">Fresh Injera</h3>
+                <p class="type-body-sm text-muted" data-i18n="offerings.card2.desc">Authentic, continuously baked teff injera produced hygienically and restocked throughout the day.</p>
+                <a href="#contact" class="offering-link type-label-md" data-inquiry-preset="staples">
+                  <span data-i18n="offerings.inquireLink">Inquire now</span>
+                  <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+                </a>
+              </div>
+            </article>
+
+            <article class="offering-card">
+              <div class="offering-thumb" aria-hidden="true">
+                <span class="material-symbols-outlined">breakfast_dining</span>
+              </div>
+              <div class="offering-body">
+                <h3 class="type-title-lg" data-i18n="offerings.card3.title">Freshly Baked Bread</h3>
+                <p class="type-body-sm text-muted" data-i18n="offerings.card3.desc">High-volume commercial bakery loaves and rolls baked fresh every morning for breakfast and retail.</p>
+                <a href="#contact" class="offering-link type-label-md" data-inquiry-preset="staples">
+                  <span data-i18n="offerings.inquireLink">Inquire now</span>
+                  <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+                </a>
+              </div>
+            </article>
+
+            <article class="offering-card">
+              <div class="offering-thumb" aria-hidden="true">
+                <span class="material-symbols-outlined">groups</span>
+              </div>
+              <div class="offering-body">
+                <h3 class="type-title-lg" data-i18n="offerings.card4.title">Group &amp; Event Catering</h3>
+                <p class="type-body-sm text-muted" data-i18n="offerings.card4.desc">Reliable bulk meal delivery tailored for workplaces, institutions, events, and family gatherings.</p>
+                <a href="#contact" class="offering-link type-label-md" data-inquiry-preset="catering">
+                  <span data-i18n="offerings.inquireLink">Inquire now</span>
+                  <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+                </a>
+              </div>
+            </article>
+          </div>
+
+          <!-- Sample Daily Offerings (rendered from data/site-config.json) -->
+          <div class="menu-preview">
+            <div>
+              <h3 class="type-title-md" data-i18n="offerings.sampleMenuTitle">Sample Daily Offerings</h3>
+              <p class="type-body-sm text-muted" data-i18n="offerings.sampleMenuNote">Prices and daily selections vary by outlet. Contact us for wholesale or recurring corporate meal plans.</p>
+            </div>
+            <ul id="sample-menu-list" class="menu-items-grid">
+              <!-- Populated dynamically by js/main.js from data/site-config.json -->
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. What Makes Us Unique (3-Column Trust Highlights) -->
+      <section class="section section--bordered section--lowest">
+        <div class="container section-stack">
+          <div class="section-header">
+            <h2 class="type-headline-lg" data-i18n="trust.title">What Makes Us Unique</h2>
+            <p class="type-body-md text-muted" data-i18n="trust.subtitle">Industrial-grade hygiene, uninterrupted cold-chain logistics, and zero-downtime kitchen power.</p>
+          </div>
+
+          <div class="grid-3">
+            <div class="trust-item">
+              <div class="trust-icon-box" aria-hidden="true">
+                <span class="material-symbols-outlined">verified_user</span>
+              </div>
+              <div class="trust-copy">
+                <h3 class="type-title-md" data-i18n="trust.item1.title">Hands-Free Hygienic Prep</h3>
+                <p class="type-body-sm text-muted" data-i18n="trust.item1.desc">Automated washing, chopping, and cooking equipment minimizes manual contact across every production line.</p>
+                <span class="type-label-sm trust-proof" data-i18n="trust.item1.proof">Automated prep &amp; cooking lines</span>
+              </div>
+            </div>
+
+            <div class="trust-item">
+              <div class="trust-icon-box" aria-hidden="true">
+                <span class="material-symbols-outlined">ac_unit</span>
+              </div>
+              <div class="trust-copy">
+                <h3 class="type-title-md" data-i18n="trust.item2.title">Cold-Chain &amp; Thermal Control</h3>
+                <p class="type-body-sm text-muted" data-i18n="trust.item2.desc">Strict temperature control and dedicated fleet logistics keep ingredients safe and meals fresh from kitchen to outlet.</p>
+                <span class="type-label-sm trust-proof" data-i18n="trust.item2.proof">24 deep freezers • 24 temperature regulators • 4 food trucks • 400 insulated boxes</span>
+              </div>
+            </div>
+
+            <div class="trust-item">
+              <div class="trust-icon-box" aria-hidden="true">
+                <span class="material-symbols-outlined">bolt</span>
+              </div>
+              <div class="trust-copy">
+                <h3 class="type-title-md" data-i18n="trust.item3.title">Uninterrupted Reliability</h3>
+                <p class="type-body-sm text-muted" data-i18n="trust.item3.desc">Industrial backup power ensures our kitchens run continuously so daily meals, injera, and bread are never delayed.</p>
+                <span class="type-label-sm trust-proof" data-i18n="trust.item3.proof">550 KVA generator &amp; 350 KW transformer</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. Locations & Outlets Section -->
+      <section id="locations" class="section section--bordered section--surface">
+        <div class="container section-stack">
+          <div class="section-header">
+            <h2 class="type-headline-lg" data-i18n="locations.title">Locations &amp; Outlets</h2>
+            <p class="type-body-md text-muted" data-i18n="locations.subtitle">10 retail selling points across Addis Ababa for quick daily pickup.</p>
+          </div>
+
+          <div class="grid-2">
+            <!-- Left: Search & Outlet List -->
+            <div class="outlets-controls">
+              <div class="filter-pills">
+                <button type="button" id="reset-outlet-filter" class="filter-pill type-label-md is-active" data-i18n="locations.filterAll">All Addis Ababa Outlets (10)</button>
+              </div>
+
+              <div class="search-field">
+                <label for="outlet-search" class="sr-only" data-i18n="locations.searchLabel">Search outlets by name or neighborhood</label>
+                <span class="material-symbols-outlined search-field-icon" aria-hidden="true">search</span>
+                <input id="outlet-search" type="search" class="search-input type-body-sm" placeholder="Search by outlet name or neighborhood..." data-i18n-placeholder="locations.searchPlaceholder" autocomplete="off">
+              </div>
+
+              <div id="outlet-list" class="outlet-list" role="region" aria-live="polite" aria-label="Outlet locations list">
+                <!-- Populated dynamically by js/outlets.js -->
+              </div>
+
+              <p id="outlet-empty" class="outlet-empty type-body-sm" data-i18n="locations.emptyState" hidden>No outlets match your search. Clear the search box to view all Addis Ababa outlets.</p>
+            </div>
+
+            <!-- Right: Interactive Map & Selected Outlet Details -->
+            <div class="map-panel">
+              <div class="map-embed-wrap">
+                <iframe id="outlet-map-frame" title="Map showing selected Etete Catering outlet location" data-i18n-title="locations.mapFrameTitle" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+              </div>
+              <div class="map-details">
+                <span class="type-label-sm outlet-city-tag" data-i18n="locations.selectedBadge">Selected Outlet</span>
+                <h3 id="selected-outlet-name" class="type-title-lg">Bole Medhanialem Outlet</h3>
+                <p id="selected-outlet-meta" class="type-body-sm text-muted">Addis Ababa • Bole Sub-City • Hours: 7:00 AM – 8:00 PM</p>
+                <div class="map-actions">
+                  <a id="selected-outlet-directions" href="https://www.openstreetmap.org/?mlat=8.9974&amp;mlon=38.7868#map=16/8.9974/38.7868" target="_blank" rel="noopener noreferrer" class="btn btn--secondary">
+                    <span class="material-symbols-outlined" aria-hidden="true">map</span>
+                    <span class="type-label-md" data-i18n="locations.directionsCta">Open in Maps</span>
+                  </a>
+                  <a id="selected-outlet-inquire" href="#contact" class="btn btn--primary">
+                    <span class="type-label-md" data-i18n="locations.inquireOutletCta">Inquire About This Outlet</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. Contact & Inquiry Form Section -->
+      <section id="contact" class="section section--bordered section--lowest">
+        <div class="container">
+          <div class="contact-card grid-2">
+            <!-- Left: Direct Contact Details -->
+            <div>
+              <div class="section-header">
+                <h2 class="type-headline-md" data-i18n="contact.title">Contact &amp; Catering Inquiries</h2>
+                <p class="type-body-md text-muted" data-i18n="contact.subtitle">Reach out for office lunch plans, event catering, bulk injera and bread orders, or customer feedback.</p>
+              </div>
+
+              <dl class="contact-info-list">
+                <div class="contact-info-item">
+                  <span class="material-symbols-outlined" aria-hidden="true">call</span>
+                  <div>
+                    <dt class="type-label-sm text-muted" data-i18n="contact.phoneLabel">Phone</dt>
+                    <dd class="type-body-md tabular-nums">
+                      <a id="contact-phone-link" href="tel:+251110000000">+251 11 000 0000</a>
+                    </dd>
+                  </div>
+                </div>
+
+                <div class="contact-info-item">
+                  <span class="material-symbols-outlined" aria-hidden="true">mail</span>
+                  <div>
+                    <dt class="type-label-sm text-muted" data-i18n="contact.emailLabel">Email</dt>
+                    <dd class="type-body-md">
+                      <a id="contact-email-link" href="mailto:info@etetecatering.et">info@etetecatering.et</a>
+                    </dd>
+                  </div>
+                </div>
+
+                <div class="contact-info-item">
+                  <span class="material-symbols-outlined" aria-hidden="true">location_on</span>
+                  <div>
+                    <dt class="type-label-sm text-muted" data-i18n="contact.hqLabel">Headquarters</dt>
+                    <dd id="contact-hq-address" class="type-body-md">[Headquarters Street Address], Addis Ababa, Ethiopia</dd>
+                  </div>
+                </div>
+
+                <div class="contact-info-item">
+                  <span class="material-symbols-outlined" aria-hidden="true">schedule</span>
+                  <div>
+                    <dt class="type-label-sm text-muted" data-i18n="contact.hoursLabel">Operating Hours</dt>
+                    <dd id="contact-hours" class="type-body-md">Daily: 6:30 AM – 8:30 PM</dd>
+                  </div>
+                </div>
+              </dl>
+            </div>
+
+            <!-- Right: Client-Side Validated Inquiry Form -->
+            <div>
+              <form id="inquiry-form" class="inquiry-form" novalidate>
+                <div class="form-field">
+                  <label for="inquiry-name" class="type-label-md" data-i18n="contact.form.nameLabel">Full Name</label>
+                  <input id="inquiry-name" name="name" type="text" class="form-control type-body-md" placeholder="Enter your name" data-i18n-placeholder="contact.form.namePlaceholder" required aria-describedby="error-name">
+                  <span id="error-name" class="form-error type-label-sm" role="alert"></span>
+                </div>
+
+                <div class="form-field">
+                  <label for="inquiry-contact" class="type-label-md" data-i18n="contact.form.contactLabel">Phone or Email</label>
+                  <input id="inquiry-contact" name="contact" type="text" class="form-control type-body-md" placeholder="+251 9... or name@example.com" data-i18n-placeholder="contact.form.contactPlaceholder" required aria-describedby="error-contact">
+                  <span id="error-contact" class="form-error type-label-sm" role="alert"></span>
+                </div>
+
+                <div class="form-field">
+                  <label for="inquiry-type" class="type-label-md" data-i18n="contact.form.typeLabel">Inquiry Type</label>
+                  <select id="inquiry-type" name="type" class="form-control type-body-md">
+                    <option value="daily" data-i18n="contact.form.types.daily">Daily Meals Inquiry</option>
+                    <option value="staples" data-i18n="contact.form.types.staples">Bulk Injera &amp; Bread Order</option>
+                    <option value="catering" data-i18n="contact.form.types.catering">Group &amp; Event Catering</option>
+                    <option value="feedback" data-i18n="contact.form.types.feedback">Outlet Feedback / General</option>
+                  </select>
+                </div>
+
+                <div class="form-field">
+                  <label for="inquiry-message" class="type-label-md" data-i18n="contact.form.messageLabel">Message</label>
+                  <textarea id="inquiry-message" name="message" class="form-control type-body-md" placeholder="Tell us your preferred outlet, estimated quantity, or event details..." data-i18n-placeholder="contact.form.messagePlaceholder" required aria-describedby="error-message"></textarea>
+                  <span id="error-message" class="form-error type-label-sm" role="alert"></span>
+                </div>
+
+                <button type="submit" class="btn btn--primary btn--full">
+                  <span class="type-label-lg" data-i18n="contact.form.submit">Send Inquiry</span>
+                </button>
+              </form>
+
+              <div id="inquiry-success" class="form-status" role="status" aria-live="polite" hidden>
+                <h3 class="type-title-md" data-i18n="contact.form.successTitle">Thank you — your inquiry has been recorded.</h3>
+                <p class="type-body-sm" data-i18n="contact.form.successBody">Our team will review your request and follow up shortly. For urgent orders, please call us directly.</p>
+                <div>
+                  <button type="button" id="inquiry-reset-btn" class="btn btn--secondary">
+                    <span class="type-label-md" data-i18n="contact.form.resetButton">Send Another Inquiry</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- 7. Minimal 3-Column Footer -->
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div class="footer-col">
+          <div class="brand-link">
+            <img id="footer-logo" src="assets/images/logo.jpg" alt="Etete Catering logo" data-i18n-alt="brand.logoAlt" class="brand-logo brand-logo--sm" width="32" height="32">
+            <span class="type-title-md" data-i18n="brand.name">Etete Catering</span>
+          </div>
+          <p class="type-body-sm text-muted" data-i18n="footer.summary">Clean, affordable daily Ethiopian meals, fresh injera, and bread across Addis Ababa.</p>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="type-title-md" data-i18n="footer.quickLinksTitle">Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="#daily-meals" class="footer-link type-body-sm" data-i18n="nav.dailyMeals">Daily Meals</a></li>
+            <li><a href="#our-staples" class="footer-link type-body-sm" data-i18n="nav.ourStaples">Our Staples</a></li>
+            <li><a href="#locations" class="footer-link type-body-sm" data-i18n="nav.locations">Locations</a></li>
+            <li><a href="#contact" class="footer-link type-body-sm" data-i18n="nav.contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="type-title-md" data-i18n="footer.contactTitle">Hours &amp; Contact</h3>
+          <p id="footer-phone" class="type-body-sm text-muted tabular-nums">+251 11 000 0000</p>
+          <p id="footer-hours" class="type-body-sm text-muted">Daily: 6:30 AM – 8:30 PM</p>
+
+          <div class="footer-lang-row">
+            <button type="button" class="footer-lang-btn type-label-sm" data-lang-switch="en">English</button>
+            <span class="text-muted type-label-sm" aria-hidden="true">/</span>
+            <button type="button" class="footer-lang-btn type-label-sm" data-lang-switch="am">አማርኛ</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="container footer-bottom">
+        <p class="type-label-sm text-muted" data-i18n="footer.copyright">© 2026 Etete Catering. All rights reserved.</p>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Application Modules -->
+  <script src="js/i18n.js" defer></script>
+  <script src="js/outlets.js" defer></script>
+  <script src="js/contact-form.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
