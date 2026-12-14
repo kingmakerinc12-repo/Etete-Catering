@@ -90,17 +90,24 @@
     }
   }
 
-  function goToSlide(index) {
+  function goToSlide(index, direction) {
     if (!slides.length) return;
     var prevIndex = currentIndex;
     currentIndex = (index + slides.length) % slides.length;
+    var dir = direction || (index >= prevIndex ? 'next' : 'prev');
 
     if (prevIndex !== currentIndex) {
       unloadSlideMedia(prevIndex);
       slides[prevIndex].setAttribute('hidden', '');
+      slides[prevIndex].classList.remove('is-entering-next', 'is-entering-prev');
     }
 
-    slides[currentIndex].removeAttribute('hidden');
+    var nextSlide = slides[currentIndex];
+    nextSlide.removeAttribute('hidden');
+    nextSlide.classList.remove('is-entering-next', 'is-entering-prev');
+    // Force reflow so rapid consecutive clicks replay the slide animation
+    void nextSlide.offsetWidth;
+    nextSlide.classList.add(dir === 'prev' ? 'is-entering-prev' : 'is-entering-next');
 
     for (var j = 0; j < dots.length; j++) {
       var isActive = j === currentIndex;
@@ -174,7 +181,7 @@
       (function (slideIdx, vid) {
         vid.addEventListener('ended', function () {
           if (slideIdx === currentIndex && !reducedMotion) {
-            goToSlide(currentIndex + 1);
+            goToSlide(currentIndex + 1, 'next');
           }
         });
         vid.addEventListener('click', function () {
@@ -297,13 +304,13 @@
 
     if (prevBtn) {
       prevBtn.addEventListener('click', function () {
-        goToSlide(currentIndex - 1);
+        goToSlide(currentIndex - 1, 'prev');
       });
     }
 
     if (nextBtn) {
       nextBtn.addEventListener('click', function () {
-        goToSlide(currentIndex + 1);
+        goToSlide(currentIndex + 1, 'next');
       });
     }
 

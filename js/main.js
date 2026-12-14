@@ -179,9 +179,28 @@
       });
   }
 
+  function initPressBounce() {
+    var selector = '.btn, .btn-icon, .lang-btn, .footer-lang-btn, .brand-link, .filter-pill, .video-dot';
+    document.addEventListener('click', function (event) {
+      var target = event.target.closest(selector);
+      if (!target) return;
+
+      target.classList.remove('is-bouncing');
+      void target.offsetWidth;
+      target.classList.add('is-bouncing');
+    });
+
+    document.addEventListener('animationend', function (event) {
+      if (event.animationName === 'uiPressBounce' && event.target) {
+        event.target.classList.remove('is-bouncing');
+      }
+    });
+  }
+
   function bootstrap() {
     initMobileMenu();
     initInquiryPresets();
+    initPressBounce();
 
     if (global.EteteContactForm) {
       global.EteteContactForm.init();

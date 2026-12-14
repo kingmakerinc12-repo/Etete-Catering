@@ -10,6 +10,11 @@
   min-height: 44px;
   border-radius: var(--radius-sm);
   flex-shrink: 0;
+  transition: transform 280ms cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.brand-link:active {
+  transform: scale(0.94);
 }
 
 .brand-logo {
@@ -62,7 +67,12 @@
   border-radius: var(--radius-full);
   color: var(--color-on-surface-variant);
   transition: background-color var(--duration-state) var(--ease-state),
-              color var(--duration-state) var(--ease-state);
+              color var(--duration-state) var(--ease-state),
+              transform 280ms cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.lang-btn:active {
+  transform: scale(0.92);
 }
 
 .lang-btn:hover {
@@ -87,7 +97,12 @@
   text-align: center;
   transition: background-color var(--duration-state) var(--ease-state),
               border-color var(--duration-state) var(--ease-state),
-              color var(--duration-state) var(--ease-state);
+              color var(--duration-state) var(--ease-state),
+              transform 280ms cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.btn:active {
+  transform: scale(0.95);
 }
 
 .btn--primary {
@@ -124,7 +139,14 @@
   background-color: var(--color-surface-container-lowest);
   color: var(--color-on-surface);
   border: 1px solid var(--color-outline-variant);
-  transition: background-color var(--duration-state) var(--ease-state);
+  transition: background-color var(--duration-state) var(--ease-state),
+              border-color var(--duration-state) var(--ease-state),
+              color var(--duration-state) var(--ease-state),
+              transform 280ms cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.btn-icon:active {
+  transform: scale(0.9);
 }
 
 .btn-icon:hover {
@@ -650,6 +672,12 @@ textarea.form-control {
   padding-inline: var(--space-xs);
   color: var(--color-on-surface);
   text-underline-offset: 4px;
+  transition: color var(--duration-state) var(--ease-state),
+              transform 280ms cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.footer-lang-btn:active {
+  transform: scale(0.92);
 }
 
 .footer-lang-btn:hover {
@@ -775,4 +803,70 @@ textarea.form-control {
 .video-dot.is-active {
   width: 32px;
   background-color: var(--color-primary);
+}
+
+/* Video Slide & Button Bounce Animations */
+@keyframes videoSlideFromRight {
+  from {
+    opacity: 0;
+    transform: translateX(36px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes videoSlideFromLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-36px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.video-slide.is-entering-next {
+  animation: videoSlideFromRight 340ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.video-slide.is-entering-prev {
+  animation: videoSlideFromLeft 340ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes uiPressBounce {
+  0% {
+    transform: scale(1);
+  }
+  35% {
+    transform: scale(0.92);
+  }
+  70% {
+    transform: scale(1.05);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.is-bouncing {
+  animation: uiPressBounce 360ms cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .video-slide.is-entering-next,
+  .video-slide.is-entering-prev,
+  .is-bouncing {
+    animation: none;
+  }
+
+  .brand-link:active,
+  .lang-btn:active,
+  .footer-lang-btn:active,
+  .btn:active,
+  .btn-icon:active {
+    transform: none;
+  }
 }
