@@ -22,7 +22,7 @@
     return (
       'https://res.cloudinary.com/' +
       encodeURIComponent(cloudName) +
-      '/video/upload/f_mp4,vc_h264,q_auto,ac_none,w_720/' +
+      '/video/upload/f_mp4,vc_h264,q_auto:eco,ac_none,w_640/' +
       encodeURIComponent(publicId) +
       '.mp4'
     );
@@ -32,18 +32,34 @@
     return (
       'https://res.cloudinary.com/' +
       encodeURIComponent(cloudName) +
-      '/video/upload/so_0,f_jpg,q_auto,w_720/' +
+      '/video/upload/so_0,f_auto,q_auto:eco,w_640/' +
       encodeURIComponent(publicId) +
       '.jpg'
     );
   }
 
-  function ensureVideoLoaded(index) {
+  function loadSlideMedia(index) {
     var video = videos[index];
     if (!video) return;
 
+    if (!video.getAttribute('poster') && video.dataset.poster) {
+      video.poster = video.dataset.poster;
+    }
     if (!video.getAttribute('src') && video.dataset.src) {
       video.src = video.dataset.src;
+      video.load();
+    }
+  }
+
+  function unloadSlideMedia(index) {
+    var video = videos[index];
+    if (!video) return;
+
+    if (!video.paused) {
+      video.pause();
+    }
+    if (video.getAttribute('src')) {
+      video.removeAttribute('src');
       video.load();
     }
   }
@@ -63,36 +79,28 @@
   }
 
   function syncPlayback() {
-    for (var i = 0; i < videos.length; i++) {
-      var video = videos[i];
-      if (!video) continue;
+    var activeVideo = videos[currentIndex];
+    if (!activeVideo) return;
 
-      if (i === currentIndex) {
-        ensureVideoLoaded(i);
-        if (isInViewport && !reducedMotion) {
-          playVideoSafely(video);
-        }
-      } else if (!video.paused) {
-        video.pause();
-      }
+    if (isInViewport && !reducedMotion) {
+      loadSlideMedia(currentIndex);
+      playVideoSafely(activeVideo);
+    } else if (!activeVideo.paused) {
+      activeVideo.pause();
     }
   }
 
   function goToSlide(index) {
     if (!slides.length) return;
+    var prevIndex = currentIndex;
     currentIndex = (index + slides.length) % slides.length;
 
-    for (var i = 0; i < slides.length; i++) {
-      if (i === currentIndex) {
-        slides[i].removeAttribute('hidden');
-      } else {
-        slides[i].setAttribute('hidden', '');
-        if (videos[i]) {
-          videos[i].pause();
-          videos[i].currentTime = 0;
-        }
-      }
+    if (prevIndex !== currentIndex) {
+      unloadSlideMedia(prevIndex);
+      slides[prevIndex].setAttribute('hidden', '');
     }
+
+    slides[currentIndex].removeAttribute('hidden');
 
     for (var j = 0; j < dots.length; j++) {
       var isActive = j === currentIndex;
@@ -102,7 +110,7 @@
 
     var activeVideo = videos[currentIndex];
     if (activeVideo) {
-      ensureVideoLoaded(currentIndex);
+      loadSlideMedia(currentIndex);
       activeVideo.currentTime = 0;
       if (isInViewport && !reducedMotion) {
         playVideoSafely(activeVideo);
@@ -153,23 +161,22 @@
       video.setAttribute('autoplay', '');
       video.setAttribute('playsinline', '');
       video.setAttribute('webkit-playsinline', '');
-      video.setAttribute('preload', i === currentIndex ? 'metadata' : 'none');
+      video.setAttribute('preload', 'none');
       video.setAttribute('aria-hidden', 'true');
-      video.poster = buildPosterUrl(cloudName, item.publicId);
+      video.dataset.poster = buildPosterUrl(cloudName, item.publicId);
       video.dataset.src = buildVideoUrl(cloudName, item.publicId);
 
+      // Only load the initial active poster; video src loads when scrolled into view
       if (i === currentIndex) {
-        video.src = video.dataset.src;
+        video.poster = video.dataset.poster;
       }
 
-      // Auto-advance to next video when current clip finishes
       (function (slideIdx, vid) {
         vid.addEventListener('ended', function () {
           if (slideIdx === currentIndex && !reducedMotion) {
             goToSlide(currentIndex + 1);
           }
         });
-        // Tap fallback for mobile browsers in Low Power Mode
         vid.addEventListener('click', function () {
           if (vid.paused) {
             playVideoSafely(vid);
