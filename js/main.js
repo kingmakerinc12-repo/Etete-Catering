@@ -200,6 +200,9 @@
         if (global.EteteOutlets) {
           global.EteteOutlets.init(config.outlets);
         }
+        if (global.EteteGallery) {
+          global.EteteGallery.init(config.videoGallery);
+        }
       }
     });
 

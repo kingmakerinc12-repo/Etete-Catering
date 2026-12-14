@@ -660,3 +660,114 @@ textarea.form-control {
 .text-muted {
   color: var(--color-on-surface-variant);
 }
+
+/* Video Gallery Slider */
+.video-slider-row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+@media (min-width: 768px) {
+  .video-slider-row {
+    gap: var(--space-lg);
+  }
+}
+
+.video-nav-btn {
+  flex-shrink: 0;
+}
+
+.video-nav-btn:hover {
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+}
+
+.video-viewport {
+  flex: 1;
+  min-width: 0;
+}
+
+.video-slide {
+  border-radius: var(--radius-md);
+  background-color: var(--color-surface-container-lowest);
+  border: 1px solid var(--color-outline-variant);
+  overflow: hidden;
+}
+
+.video-stage {
+  width: 100%;
+  height: 320px;
+  background-color: #141714;
+  border-bottom: 1px solid var(--color-outline-variant);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  position: relative;
+}
+
+@media (min-width: 768px) {
+  .video-stage {
+    height: 460px;
+  }
+}
+
+.video-player {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.video-caption-bar {
+  padding: var(--space-md) var(--space-lg);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+@media (min-width: 640px) {
+  .video-caption-bar {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+}
+
+.video-caption-copy {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+}
+
+.video-counter {
+  color: var(--color-on-surface-variant);
+  flex-shrink: 0;
+}
+
+.video-dots {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+}
+
+.video-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: var(--radius-full);
+  background-color: var(--color-outline-variant);
+  transition: width var(--duration-state) var(--ease-state),
+              background-color var(--duration-state) var(--ease-state);
+}
+
+.video-dot:hover {
+  background-color: var(--color-outline);
+}
+
+.video-dot.is-active {
+  width: 32px;
+  background-color: var(--color-primary);
+}

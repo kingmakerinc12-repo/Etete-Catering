@@ -257,8 +257,36 @@
         </div>
       </section>
 
-      <!-- 5. Locations & Outlets Section -->
-      <section id="locations" class="section section--bordered section--surface">
+      <!-- 5. Video Gallery Slider Section -->
+      <section id="video-gallery" class="section section--bordered section--surface">
+        <div class="container section-stack">
+          <div class="section-header">
+            <h2 class="type-headline-lg" data-i18n="videos.title">Inside Our Kitchen &amp; Outlets</h2>
+            <p class="type-body-md text-muted" data-i18n="videos.subtitle">See how we prepare fresh daily meals, bake teff injera, and serve our neighborhoods.</p>
+          </div>
+
+          <div class="video-slider-row">
+            <button type="button" id="video-prev-btn" class="btn-icon video-nav-btn" aria-label="Previous video" data-i18n-aria-label="videos.prevAria">
+              <span class="material-symbols-outlined" aria-hidden="true">chevron_left</span>
+            </button>
+
+            <div id="video-gallery-viewport" class="video-viewport" role="region" aria-live="polite">
+              <!-- Populated dynamically by js/gallery.js -->
+            </div>
+
+            <button type="button" id="video-next-btn" class="btn-icon video-nav-btn" aria-label="Next video" data-i18n-aria-label="videos.nextAria">
+              <span class="material-symbols-outlined" aria-hidden="true">chevron_right</span>
+            </button>
+          </div>
+
+          <div id="video-gallery-dots" class="video-dots" role="group" aria-label="Select video slide" data-i18n-aria-label="videos.dotsAria">
+            <!-- Populated dynamically by js/gallery.js -->
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. Locations & Outlets Section -->
+      <section id="locations" class="section section--bordered section--lowest">
         <div class="container section-stack">
           <div class="section-header">
             <h2 class="type-headline-lg" data-i18n="locations.title">Locations &amp; Outlets</h2>
@@ -309,8 +337,8 @@
         </div>
       </section>
 
-      <!-- 6. Contact & Inquiry Form Section -->
-      <section id="contact" class="section section--bordered section--lowest">
+      <!-- 7. Contact & Inquiry Form Section -->
+      <section id="contact" class="section section--bordered section--surface">
         <div class="container">
           <div class="contact-card grid-2">
             <!-- Left: Direct Contact Details -->
@@ -455,6 +483,7 @@
   <!-- Application Modules -->
   <script src="js/i18n.js" defer></script>
   <script src="js/outlets.js" defer></script>
+  <script src="js/gallery.js" defer></script>
   <script src="js/contact-form.js" defer></script>
   <script src="js/main.js" defer></script>
 </body>

@@ -13,6 +13,75 @@
     "heroImage": "assets/images/hero-placeholder.svg",
     "aboutImage": "assets/images/kitchen-placeholder.svg"
   },
+  "videoGallery": {
+    "cloudName": "etete-catering",
+    "items": [
+      {
+        "id": "video-1",
+        "publicId": "video_2026-12-14_10-30-04",
+        "titleEn": "Central Kitchen Preparation",
+        "titleAm": "የዋናው ኩሽና የምግብ ዝግጅት",
+        "descEn": "Clean, high-volume daily meal preparation in our central kitchen.",
+        "descAm": "በዋናው ኩሽናችን ንጹህ እና በብዛት የሚዘጋጅ የዕለት ምግብ ዝግጅት።"
+      },
+      {
+        "id": "video-2",
+        "publicId": "video_2026-12-14_10-30-09",
+        "titleEn": "Fresh Teff Injera Baking",
+        "titleAm": "ትኩስ የጤፍ እንጀራ መጋገር",
+        "descEn": "Continuous hygienic injera baking for our Addis Ababa outlets.",
+        "descAm": "ለአዲስ አበባ ቅርንጫፎቻችን በንጽህና የሚጋገር ትኩስ የጤፍ እንጀራ።"
+      },
+      {
+        "id": "video-3",
+        "publicId": "video_2026-12-14_10-30-13",
+        "titleEn": "Daily Bakery Production",
+        "titleAm": "የዕለት ዳቦ መጋገሪያ",
+        "descEn": "Freshly baked bread loaves and rolls prepared every morning.",
+        "descAm": "በየማለዳው በትኩስነት የሚዘጋጁ የዳቦ ሎፎች።"
+      },
+      {
+        "id": "video-4",
+        "publicId": "video_2026-12-14_10-30-17",
+        "titleEn": "Hygienic Food Packaging",
+        "titleAm": "ንጹህ የምግብ ማሸግ ሂደት",
+        "descEn": "Carefully portioned and sealed meals ready for daily pickup.",
+        "descAm": "ለዕለታዊ ሽያጭ በንጽህና የታሸጉ የምሳ ምግቦች።"
+      },
+      {
+        "id": "video-5",
+        "publicId": "video_2026-12-14_10-30-21",
+        "titleEn": "Thermal Logistics & Delivery",
+        "titleAm": "የምግብ ስርጭት እና ትራንስፖርት",
+        "descEn": "Insulated transport keeping meals hot and fresh to every outlet.",
+        "descAm": "ምግቦች በትኩስነታቸው ወደ ቅርንጫፎች የሚደርሱበት የስርጭት ሂደት።"
+      },
+      {
+        "id": "video-6",
+        "publicId": "video_2026-12-14_10-37-00",
+        "titleEn": "Inside Our Neighborhood Outlets",
+        "titleAm": "በቅርንጫፎቻችን ውስጥ",
+        "descEn": "How our retail selling points welcome everyday customers.",
+        "descAm": "የመሸጫ ቅርንጫፎቻችን ደንበኞችን እንዴት እንደሚያስተናግዱ።"
+      },
+      {
+        "id": "video-7",
+        "publicId": "video_2026-12-14_10-37-07",
+        "titleEn": "Automated Kitchen Lines",
+        "titleAm": "ዘመናዊ የኩሽና መስመሮች",
+        "descEn": "Modern equipment minimizing manual contact for consistent quality.",
+        "descAm": "የእጅ ንክኪን የሚቀንሱ ዘመናዊ የምግብ ማብሰያ መሣሪያዎች።"
+      },
+      {
+        "id": "video-8",
+        "publicId": "video_2026-12-14_10-50-50",
+        "titleEn": "Serving Addis Ababa Daily",
+        "titleAm": "አዲስ አበባን በየቀኑ ማገልገል",
+        "descEn": "Fresh, affordable meals and staples across our 10 city locations.",
+        "descAm": "በ10 የአዲስ አበባ ቅርንጫፎቻችን ትኩስ እና ተመጣጣኝ ምግቦች።"
+      }
+    ]
+  },
   "sampleMenu": [
     {
       "id": "meal-combo",

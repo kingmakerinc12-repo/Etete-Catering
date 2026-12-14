@@ -87,6 +87,14 @@
       "proof": "550 KVA generator & 350 KW transformer"
     }
   },
+  "videos": {
+    "title": "Inside Our Kitchen & Outlets",
+    "subtitle": "See how we prepare fresh daily meals, bake teff injera, and serve our neighborhoods.",
+    "prevAria": "Previous video",
+    "nextAria": "Next video",
+    "dotsAria": "Select video slide",
+    "slideAria": "Video"
+  },
   "locations": {
     "title": "Locations & Outlets",
     "subtitle": "10 retail selling points across Addis Ababa for quick daily pickup.",

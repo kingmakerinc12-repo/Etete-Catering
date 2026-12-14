@@ -1,0 +1,266 @@
+(function (global) {
+  'use strict';
+
+  var galleryConfig = null;
+  var currentIndex = 0;
+  var isInViewport = false;
+  var reducedMotion = false;
+
+  var slides = [];
+  var videos = [];
+  var dots = [];
+
+  function getLang() {
+    return global.EteteI18n ? global.EteteI18n.getLanguage() : 'en';
+  }
+
+  function t(key, fallback) {
+    return global.EteteI18n ? global.EteteI18n.t(key, fallback) : fallback;
+  }
+
+  function buildVideoUrl(cloudName, publicId) {
+    return (
+      'https://res.cloudinary.com/' +
+      encodeURIComponent(cloudName) +
+      '/video/upload/f_auto,q_auto,ac_none,w_960/' +
+      encodeURIComponent(publicId) +
+      '.mp4'
+    );
+  }
+
+  function buildPosterUrl(cloudName, publicId) {
+    return (
+      'https://res.cloudinary.com/' +
+      encodeURIComponent(cloudName) +
+      '/video/upload/so_0,f_auto,q_auto,w_960/' +
+      encodeURIComponent(publicId) +
+      '.jpg'
+    );
+  }
+
+  function ensureVideoLoaded(index) {
+    var video = videos[index];
+    if (!video) return;
+
+    if (!video.getAttribute('src') && video.dataset.src) {
+      video.src = video.dataset.src;
+    }
+  }
+
+  function syncPlayback() {
+    for (var i = 0; i < videos.length; i++) {
+      var video = videos[i];
+      if (!video) continue;
+
+      if (i === currentIndex && isInViewport && !reducedMotion) {
+        ensureVideoLoaded(i);
+        var playPromise = video.play();
+        if (playPromise && typeof playPromise.catch === 'function') {
+          playPromise.catch(function () {
+            // Autoplay may be blocked by browser power-saving policies; poster remains visible.
+          });
+        }
+      } else if (!video.paused) {
+        video.pause();
+      }
+    }
+  }
+
+  function goToSlide(index) {
+    if (!slides.length) return;
+    currentIndex = (index + slides.length) % slides.length;
+
+    for (var i = 0; i < slides.length; i++) {
+      if (i === currentIndex) {
+        slides[i].removeAttribute('hidden');
+      } else {
+        slides[i].setAttribute('hidden', '');
+      }
+    }
+
+    for (var j = 0; j < dots.length; j++) {
+      var isActive = j === currentIndex;
+      dots[j].classList.toggle('is-active', isActive);
+      dots[j].setAttribute('aria-current', isActive ? 'true' : 'false');
+    }
+
+    syncPlayback();
+  }
+
+  function render() {
+    var viewport = document.getElementById('video-gallery-viewport');
+    var dotsContainer = document.getElementById('video-gallery-dots');
+    if (!viewport || !dotsContainer || !galleryConfig) return;
+
+    var cloudName = galleryConfig.cloudName || 'etete-catering';
+    var items = galleryConfig.items || [];
+    if (!items.length) return;
+
+    var lang = getLang();
+    var slideLabel = t('videos.slideAria', 'Video');
+
+    viewport.innerHTML = '';
+    dotsContainer.innerHTML = '';
+    slides = [];
+    videos = [];
+    dots = [];
+
+    var slidesFrag = document.createDocumentFragment();
+    var dotsFrag = document.createDocumentFragment();
+
+    for (var i = 0; i < items.length; i++) {
+      var item = items[i];
+      var article = document.createElement('article');
+      article.className = 'video-slide';
+      if (i !== currentIndex) {
+        article.setAttribute('hidden', '');
+      }
+
+      var stage = document.createElement('div');
+      stage.className = 'video-stage';
+
+      var video = document.createElement('video');
+      video.className = 'video-player';
+      video.muted = true;
+      video.defaultMuted = true;
+      video.volume = 0;
+      video.loop = true;
+      video.playsInline = true;
+      video.setAttribute('muted', '');
+      video.setAttribute('loop', '');
+      video.setAttribute('playsinline', '');
+      video.setAttribute('preload', 'none');
+      video.setAttribute('aria-hidden', 'true');
+      video.poster = buildPosterUrl(cloudName, item.publicId);
+      video.dataset.src = buildVideoUrl(cloudName, item.publicId);
+
+      stage.appendChild(video);
+
+      var captionBar = document.createElement('div');
+      captionBar.className = 'video-caption-bar';
+
+      var copyDiv = document.createElement('div');
+      copyDiv.className = 'video-caption-copy';
+
+      var titleEl = document.createElement('h3');
+      titleEl.className = 'type-title-md';
+      titleEl.dataset.slideIndex = String(i);
+      titleEl.textContent = lang === 'am' ? item.titleAm : item.titleEn;
+
+      var descEl = document.createElement('p');
+      descEl.className = 'type-body-sm text-muted';
+      descEl.dataset.slideIndex = String(i);
+      descEl.textContent = lang === 'am' ? item.descAm : item.descEn;
+
+      copyDiv.appendChild(titleEl);
+      copyDiv.appendChild(descEl);
+
+      var counterEl = document.createElement('span');
+      counterEl.className = 'type-label-sm video-counter tabular-nums';
+      counterEl.textContent = i + 1 + ' / ' + items.length;
+
+      captionBar.appendChild(copyDiv);
+      captionBar.appendChild(counterEl);
+
+      article.appendChild(stage);
+      article.appendChild(captionBar);
+
+      slidesFrag.appendChild(article);
+      slides.push(article);
+      videos.push(video);
+
+      var dotBtn = document.createElement('button');
+      dotBtn.type = 'button';
+      dotBtn.className = 'video-dot' + (i === currentIndex ? ' is-active' : '');
+      dotBtn.setAttribute('aria-label', slideLabel + ' ' + (i + 1));
+      dotBtn.setAttribute('aria-current', i === currentIndex ? 'true' : 'false');
+      dotBtn.dataset.index = String(i);
+      dotBtn.addEventListener('click', function (event) {
+        var idx = parseInt(event.currentTarget.dataset.index, 10);
+        goToSlide(idx);
+      });
+
+      dotsFrag.appendChild(dotBtn);
+      dots.push(dotBtn);
+    }
+
+    viewport.appendChild(slidesFrag);
+    dotsContainer.appendChild(dotsFrag);
+  }
+
+  function updateLanguageText() {
+    if (!galleryConfig || !galleryConfig.items) return;
+    var items = galleryConfig.items;
+    var lang = getLang();
+    var slideLabel = t('videos.slideAria', 'Video');
+
+    for (var i = 0; i < slides.length; i++) {
+      var item = items[i];
+      if (!item) continue;
+
+      var titleEl = slides[i].querySelector('h3');
+      var descEl = slides[i].querySelector('p');
+      if (titleEl) titleEl.textContent = lang === 'am' ? item.titleAm : item.titleEn;
+      if (descEl) descEl.textContent = lang === 'am' ? item.descAm : item.descEn;
+      if (dots[i]) dots[i].setAttribute('aria-label', slideLabel + ' ' + (i + 1));
+    }
+  }
+
+  function observeSection() {
+    var section = document.getElementById('video-gallery');
+    if (!section) return;
+
+    if (!('IntersectionObserver' in global)) {
+      isInViewport = true;
+      syncPlayback();
+      return;
+    }
+
+    var observer = new IntersectionObserver(
+      function (entries) {
+        for (var i = 0; i < entries.length; i++) {
+          if (entries[i].target === section) {
+            isInViewport = entries[i].isIntersecting;
+            syncPlayback();
+          }
+        }
+      },
+      { threshold: 0.15 }
+    );
+
+    observer.observe(section);
+  }
+
+  function init(config) {
+    if (!config || !config.items || !config.items.length) return;
+    galleryConfig = config;
+
+    if (global.matchMedia) {
+      reducedMotion = global.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    }
+
+    render();
+    observeSection();
+
+    var prevBtn = document.getElementById('video-prev-btn');
+    var nextBtn = document.getElementById('video-next-btn');
+
+    if (prevBtn) {
+      prevBtn.addEventListener('click', function () {
+        goToSlide(currentIndex - 1);
+      });
+    }
+
+    if (nextBtn) {
+      nextBtn.addEventListener('click', function () {
+        goToSlide(currentIndex + 1);
+      });
+    }
+
+    document.addEventListener('etete:languagechange', updateLanguageText);
+  }
+
+  global.EteteGallery = {
+    init: init
+  };
+})(window);
