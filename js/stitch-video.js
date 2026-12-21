@@ -83,6 +83,8 @@
   function initPressBounce() {
     var style = document.createElement('style');
     style.textContent =
+      'html{scroll-behavior:smooth}' +
+      '@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}' +
       '@keyframes stitchBounce{0%{transform:scale(1)}35%{transform:scale(0.93)}70%{transform:scale(1.04)}100%{transform:scale(1)}}' +
       '.stitch-bouncing{animation:stitchBounce 320ms cubic-bezier(0.34,1.56,0.64,1)}' +
       '@media(prefers-reduced-motion:reduce){.stitch-bouncing{animation:none}}';
