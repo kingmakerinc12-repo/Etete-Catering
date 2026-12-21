@@ -22,10 +22,8 @@
   }
 
   function initBackgroundVideo() {
-    var section = document.getElementById('kitchen-video-section');
-    if (!section) return;
-    var video = section.querySelector('video');
-    if (!video) return;
+    var sections = document.querySelectorAll('#kitchen-video-section, #how-we-cook-video-section');
+    if (!sections.length) return;
 
     fetch('data/site-config.json')
       .then(function (res) {
@@ -38,44 +36,49 @@
 
         var cloudName = config.videoGallery.cloudName || 'etete-catering';
         var items = config.videoGallery.items;
-        var index = 0;
 
-        video.muted = true;
-        video.defaultMuted = true;
-        video.volume = 0;
-        video.loop = false;
-        video.removeAttribute('loop');
-        video.playsInline = true;
-        video.setAttribute('muted', '');
-        video.setAttribute('playsinline', '');
-        video.setAttribute('webkit-playsinline', '');
+        sections.forEach(function (section) {
+          var video = section.querySelector('video');
+          if (!video) return;
 
-        function playIndex(i) {
-          index = (i + items.length) % items.length;
-          var item = items[index];
-          video.poster = buildPosterUrl(cloudName, item.publicId);
-          video.src = buildVideoUrl(cloudName, item.publicId);
-          video.load();
-          var p = video.play();
-          if (p && typeof p.catch === 'function') {
-            p.catch(function () {});
-          }
-        }
+          var index = 0;
+          video.muted = true;
+          video.defaultMuted = true;
+          video.volume = 0;
+          video.loop = false;
+          video.removeAttribute('loop');
+          video.playsInline = true;
+          video.setAttribute('muted', '');
+          video.setAttribute('playsinline', '');
+          video.setAttribute('webkit-playsinline', '');
 
-        video.addEventListener('ended', function () {
-          playIndex(index + 1);
-        });
-
-        section.addEventListener('click', function () {
-          if (video.paused) {
+          function playIndex(i) {
+            index = (i + items.length) % items.length;
+            var item = items[index];
+            video.poster = buildPosterUrl(cloudName, item.publicId);
+            video.src = buildVideoUrl(cloudName, item.publicId);
+            video.load();
             var p = video.play();
             if (p && typeof p.catch === 'function') {
               p.catch(function () {});
             }
           }
-        });
 
-        playIndex(0);
+          video.addEventListener('ended', function () {
+            playIndex(index + 1);
+          });
+
+          section.addEventListener('click', function () {
+            if (video.paused) {
+              var p = video.play();
+              if (p && typeof p.catch === 'function') {
+                p.catch(function () {});
+              }
+            }
+          });
+
+          playIndex(0);
+        });
       })
       .catch(function () {});
   }
