@@ -1,0 +1,361 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/jpeg" href="assets/images/logo.jpg">
+  <link rel="preconnect" href="https://res.cloudinary.com" crossorigin>
+  <title>Contact &amp; Locations — Etete Catering</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#9E3B24',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#F7E2DC',
+        'on-primary-container': '#5C1D0E',
+        'secondary': '#2F4838',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#DCE8E0',
+        'on-secondary-container': '#1E3125',
+        'accent': '#C88A2B',
+        'on-accent': '#1C1917',
+        'accent-container': '#F8ECD5',
+        'on-accent-container': '#4A3107',
+        'surface': '#FAF7F2',
+        'on-surface': '#1C1917',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F6F2EA',
+        'surface-container': '#F2ECE1',
+        'surface-container-high': '#EBE4D6',
+        'on-surface-variant': '#57534E',
+        'outline': '#787169',
+        'outline-variant': '#E5DEC9',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'success': '#2F4838',
+        'on-success': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Yrsa"', 'sans-serif'],
+        'headline': ['"Yrsa"', 'sans-serif'],
+        'title': ['"Lato"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&amp;family=Noto+Sans+Ethiopic:wght@400;600;700&amp;family=Red+Hat+Mono:wght@500&amp;family=Yrsa:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    body { font-family: 'Lato', 'Noto Sans Ethiopic', sans-serif; }
+    .font-display, .font-headline { font-family: 'Yrsa', 'Noto Sans Ethiopic', serif; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Persistent Top Header -->
+  <header class="sticky top-0 z-40 bg-surface border-b border-outline-variant">
+    <div class="max-w-7xl mx-auto px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md">
+      <a href="index.html" class="flex items-center gap-gutter-sm shrink-0">
+        <img src="assets/images/logo.jpg" alt="Etete Catering logo" class="w-11 h-11 rounded-full object-cover shrink-0 border border-outline-variant">
+        <span data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface leading-tight">Etete Catering</span>
+      </a>
+
+      <nav aria-label="Primary" class="hidden md:flex items-center gap-gutter-lg">
+        <a href="index.html" data-i18n="nav_home" class="font-label text-label-lg text-on-surface-variant hover:text-primary py-1 transition-colors duration-state-change">Home</a>
+        <a href="how-we-cook.html" data-i18n="nav_cook" class="font-label text-label-lg text-on-surface-variant hover:text-primary py-1 transition-colors duration-state-change">How We Cook</a>
+        <a href="menu.html" data-i18n="nav_menu" class="font-label text-label-lg text-on-surface-variant hover:text-primary py-1 transition-colors duration-state-change">Menu</a>
+        <a href="contact-locations.html" data-i18n="nav_contact" class="font-label text-label-lg text-primary border-b-2 border-primary py-1">Contact</a>
+      </nav>
+
+      <div class="flex items-center gap-gutter-sm shrink-0">
+        <div role="group" aria-label="Language selector" class="inline-flex items-center rounded-full bg-surface-container border border-outline-variant p-0.5">
+          <button type="button" data-lang-btn="en" class="lang-btn px-2.5 py-1 rounded-full font-label text-label-sm bg-primary text-on-primary transition-colors duration-state-change">EN</button>
+          <button type="button" data-lang-btn="am" class="lang-btn px-2.5 py-1 rounded-full font-label text-label-sm text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">አማ</button>
+          <button type="button" data-lang-btn="om" class="lang-btn px-2.5 py-1 rounded-full font-label text-label-sm text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">OM</button>
+        </div>
+
+        <a href="contact-locations.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="hidden sm:inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-2.5 rounded bg-primary text-on-primary font-label text-label-lg hover:opacity-95 transition-colors duration-state-change">
+          <span data-design-text-token="label-lg" data-i18n="cta_contact">Get in Touch</span>
+        </a>
+
+        <button type="button" id="mobile-menu-btn" aria-label="Toggle navigation menu" class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded border border-outline-variant bg-surface-container-lowest text-on-surface">
+          <span class="material-symbols-outlined" aria-hidden="true">menu</span>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-menu" hidden class="md:hidden border-t border-outline-variant bg-surface-container-lowest px-gutter-lg py-gutter-md">
+      <nav class="flex flex-col gap-gutter-sm">
+        <a href="index.html" data-i18n="nav_home" class="font-label text-label-lg text-on-surface-variant py-2">Home</a>
+        <a href="how-we-cook.html" data-i18n="nav_cook" class="font-label text-label-lg text-on-surface-variant py-2">How We Cook</a>
+        <a href="menu.html" data-i18n="nav_menu" class="font-label text-label-lg text-on-surface-variant py-2">Menu</a>
+        <a href="contact-locations.html" data-i18n="nav_contact" class="font-label text-label-lg text-primary py-2">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="flex-1">
+    <!-- Page Header -->
+    <section class="max-w-7xl mx-auto px-gutter-lg pt-12 pb-8">
+      <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center gap-gutter-xs px-3 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label text-label-sm mb-gutter-md">
+        <span class="material-symbols-outlined text-label-md" aria-hidden="true">location_on</span>
+        <span data-design-text-token="label-sm">Bishoftu &amp; Dukem, Ethiopia</span>
+      </span>
+      <h1 data-design-text-token="display-lg" data-i18n="contact_title" class="font-display text-display-lg-mobile md:text-display-lg text-on-surface text-balance">
+        Contact &amp; Locations
+      </h1>
+      <p data-design-text-token="body-lg" data-i18n="contact_sub" class="font-body text-body-lg text-on-surface-variant text-pretty max-w-2xl mt-gutter-sm">
+        Etete Catering (Y.E Trading PLC) serves Bishoftu and Dukem. Reach out for service point details, community dining inquiries, or customer feedback.
+      </p>
+    </section>
+
+    <!-- Contact Cards & Inquiry Form -->
+    <section class="max-w-7xl mx-auto px-gutter-lg pb-12 lg:pb-section">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+        <!-- Left: Open Contact Details Flow -->
+        <div class="lg:col-span-5 flex flex-col divide-y divide-outline-variant">
+          <div class="pb-gutter-lg flex flex-col gap-gutter-xs">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-primary" aria-hidden="true">call</span>
+              <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Phone</h2>
+            </div>
+            <div class="flex flex-col gap-1 pt-1">
+              <span class="font-mono text-mono-md text-on-surface tabular-nums">+251 908 333 999</span>
+              <span class="font-mono text-mono-md text-on-surface tabular-nums">+251 912 634 790</span>
+            </div>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Available daily for Bishoftu and Dukem service inquiries.</p>
+          </div>
+
+          <div class="py-gutter-lg flex flex-col gap-gutter-xs">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-secondary" aria-hidden="true">mail</span>
+              <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Email &amp; Website</h2>
+            </div>
+            <div class="flex flex-col gap-1 pt-1">
+              <span class="font-body text-body-md text-on-surface">etetefoods830@gmail.com</span>
+              <span class="font-mono text-mono-md text-on-surface-variant">etetecatering.et</span>
+            </div>
+          </div>
+
+          <div class="pt-gutter-lg flex flex-col gap-gutter-xs">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-secondary" aria-hidden="true">pin_drop</span>
+              <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Service Areas</h2>
+            </div>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface">Bishoftu &amp; Dukem, Ethiopia</p>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Operated by Y.E Trading PLC · Cold-storage and insulated delivery coverage.</p>
+          </div>
+        </div>
+
+        <!-- Right: Customer Feedback & Location Inquiry Form -->
+        <div class="lg:col-span-7 bg-surface-container-lowest border border-outline-variant rounded-lg p-gutter-xl">
+          <h2 data-design-text-token="headline-md" data-i18n="form_heading" class="font-headline text-headline-md text-on-surface mb-2">
+            Send Feedback or Location Inquiry
+          </h2>
+          <p data-design-text-token="body-sm" data-i18n="form_sub" class="font-body text-body-sm text-on-surface-variant mb-gutter-lg">
+            We welcome messages in English, Amharic, or Afaan Oromo.
+          </p>
+
+          <form id="contact-form" class="flex flex-col gap-gutter-md">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+              <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-md" data-i18n="lbl_name" class="font-label text-label-md text-on-surface">Full name</span>
+                <input type="text" required placeholder="Tigist Bekele" class="w-full rounded border border-outline-variant bg-surface-container-lowest px-gutter-md py-2.5 text-body-md text-on-surface placeholder:text-outline focus:border-primary focus:ring-1 focus:ring-primary">
+              </label>
+
+              <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-md" data-i18n="lbl_phone" class="font-label text-label-md text-on-surface">Phone or Email</span>
+                <div class="relative flex items-center">
+                  <span aria-hidden="true" class="material-symbols-outlined absolute left-3 text-on-surface-variant text-title-md">call</span>
+                  <input type="text" required placeholder="+251 908 333 999" class="w-full rounded border border-outline-variant bg-surface-container-lowest pl-10 pr-gutter-md py-2.5 text-body-md text-on-surface placeholder:text-outline focus:border-primary focus:ring-1 focus:ring-primary">
+                </div>
+              </label>
+            </div>
+
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" data-i18n="lbl_area" class="font-label text-label-md text-on-surface">Service Area</span>
+              <select class="w-full rounded border border-outline-variant bg-surface-container-lowest px-gutter-md py-2.5 text-body-md text-on-surface focus:border-primary focus:ring-1 focus:ring-primary">
+                <option value="bishoftu">Bishoftu</option>
+                <option value="dukem">Dukem</option>
+                <option value="both">Bishoftu &amp; Dukem</option>
+              </select>
+            </label>
+
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" data-i18n="lbl_msg" class="font-label text-label-md text-on-surface">Message or Feedback</span>
+              <textarea rows="4" required placeholder="Tell us how we can help or share feedback on our meals..." class="w-full rounded border border-outline-variant bg-surface-container-lowest px-gutter-md py-2.5 text-body-md text-on-surface placeholder:text-outline focus:border-primary focus:ring-1 focus:ring-primary"></textarea>
+            </label>
+
+            <div class="pt-gutter-xs flex items-center justify-between gap-gutter-md flex-wrap">
+              <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-primary text-on-primary font-label text-label-lg hover:opacity-95 transition-colors duration-state-change">
+                <span data-design-text-token="label-lg" data-i18n="btn_send">Send Inquiry</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">send</span>
+              </button>
+              <span id="form-status" hidden class="font-label text-label-md text-secondary">Thank you — your message has been noted for our Bishoftu &amp; Dukem team.</span>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Persistent Footer -->
+  <footer class="bg-surface-container border-t border-outline-variant mt-auto">
+    <div class="max-w-7xl mx-auto px-gutter-lg py-12 grid grid-cols-1 md:grid-cols-12 gap-gutter-xl">
+      <div class="md:col-span-5 flex flex-col gap-gutter-sm">
+        <span data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">Etete Catering</span>
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant max-w-sm text-balance">
+          Operated by Y.E Trading PLC. Serving Bishoftu and Dukem, Ethiopia with clean, fairly priced everyday meals, injera, and bread.
+        </p>
+      </div>
+      <div class="md:col-span-3 flex flex-col gap-gutter-xs">
+        <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface uppercase mb-1">Pages</span>
+        <a href="index.html" class="font-body text-body-sm text-on-surface-variant hover:text-primary">Home</a>
+        <a href="how-we-cook.html" class="font-body text-body-sm text-on-surface-variant hover:text-primary">How We Cook</a>
+        <a href="menu.html" class="font-body text-body-sm text-on-surface-variant hover:text-primary">Menu</a>
+        <a href="contact-locations.html" class="font-body text-body-sm text-on-surface-variant hover:text-primary">Contact &amp; Locations</a>
+      </div>
+      <div class="md:col-span-4 flex flex-col gap-gutter-xs">
+        <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface uppercase mb-1">Direct Contact</span>
+        <span class="font-mono text-mono-md text-on-surface tabular-nums">+251 908 333 999 / +251 912 634 790</span>
+        <span class="font-body text-body-sm text-on-surface-variant">etetefoods830@gmail.com</span>
+        <span class="font-body text-body-sm text-on-surface-variant">etetecatering.et</span>
+      </div>
+    </div>
+    <div class="border-t border-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-lg py-gutter-md flex flex-wrap items-center justify-between gap-gutter-md">
+        <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">© 2026 Etete Catering (Y.E Trading PLC) · Bishoftu &amp; Dukem</span>
+        <div role="group" aria-label="Footer language selector" class="inline-flex items-center gap-gutter-sm">
+          <button type="button" data-lang-btn="en" class="lang-btn font-label text-label-sm text-primary">English</button>
+          <span class="text-outline-variant">·</span>
+          <button type="button" data-lang-btn="am" class="lang-btn font-label text-label-sm text-on-surface-variant hover:text-on-surface">አማርኛ</button>
+          <span class="text-outline-variant">·</span>
+          <button type="button" data-lang-btn="om" class="lang-btn font-label text-label-sm text-on-surface-variant hover:text-on-surface">Afaan Oromoo</button>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var translations = {
+        en: {
+          nav_home: "Home", nav_cook: "How We Cook", nav_menu: "Menu", nav_contact: "Contact", cta_contact: "Get in Touch",
+          contact_title: "Contact & Locations",
+          contact_sub: "Etete Catering (Y.E Trading PLC) serves Bishoftu and Dukem. Reach out for service point details, community dining inquiries, or customer feedback.",
+          form_heading: "Send Feedback or Location Inquiry",
+          form_sub: "We welcome messages in English, Amharic, or Afaan Oromo.",
+          lbl_name: "Full name", lbl_phone: "Phone or Email", lbl_area: "Service Area", lbl_msg: "Message or Feedback", btn_send: "Send Inquiry"
+        },
+        am: {
+          nav_home: "መነሻ", nav_cook: "አዘገጃጀታችን", nav_menu: "ምግብ ዝርዝር", nav_contact: "ያግኙን", cta_contact: "ያግኙን",
+          contact_title: "ያግኙን እና የአገልግሎት ቦታዎች",
+          contact_sub: "እቴቴ ኬተሪንግ (Y.E Trading PLC) በቢሾፍቱ እና ዱከም ያገለግላል። ስለ አገልግሎት ቦታዎች ወይም አስተያየትዎን ለማጋራት ያግኙን።",
+          form_heading: "አስተያየት ወይም የቦታ መረጃ ይጠይቁ",
+          form_sub: "መልዕክትዎን በአማርኛ፣ በአፋን ኦሮሞ ወይም በእንግሊዝኛ መላክ ይችላሉ።",
+          lbl_name: "ሙሉ ስም", lbl_phone: "ስልክ ወይም ኢሜይል", lbl_area: "የአገልግሎት አካባቢ", lbl_msg: "መልዕክት ወይም አስተያት", btn_send: "መልዕክት ላክ"
+        },
+        om: {
+          nav_home: "Fuula Duraa", nav_cook: "Akkaataa Qophii", nav_menu: "Tarree Nyaataa", nav_contact: "Nu Quunnamaa", cta_contact: "Nu Quunnamaa",
+          contact_title: "Nu Quunnamaa fi Bakka Tajaajilaa",
+          contact_sub: "Etete Catering (Y.E Trading PLC) Bishooftuu fi Dukam keessatti tajaajila. Odeeffannoo bakka tajaajilaa ykn yaada keessan nuuf ergaa.",
+          form_heading: "Yaada Yookaan Gaaffii Bakka Tajaajilaa Ergaa",
+          form_sub: "Afaan Oromoo, Amaariffa yookaan Ingiliffaan erguu dandeessu.",
+          lbl_name: "Maqaa guutuu", lbl_phone: "Bilbila ykn Iimeelii", lbl_area: "Naannoo Tajaajilaa", lbl_msg: "Ergaa ykn Yaada", btn_send: "Ergaa Ergi"
+        }
+      };
+
+      document.querySelectorAll('[data-lang-btn]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var lang = btn.getAttribute('data-lang-btn');
+          var dict = translations[lang] || translations.en;
+          document.querySelectorAll('[data-i18n]').forEach(function (el) {
+            var k = el.getAttribute('data-i18n');
+            if (dict[k]) el.textContent = dict[k];
+          });
+          document.querySelectorAll('[data-lang-btn]').forEach(function (b) {
+            var active = b.getAttribute('data-lang-btn') === lang;
+            if (b.closest('header')) {
+              b.className = active
+                ? 'lang-btn px-2.5 py-1 rounded-full font-label text-label-sm bg-primary text-on-primary transition-colors duration-state-change'
+                : 'lang-btn px-2.5 py-1 rounded-full font-label text-label-sm text-on-surface-variant hover:text-on-surface transition-colors duration-state-change';
+            }
+          });
+        });
+      });
+
+      document.getElementById('contact-form').addEventListener('submit', function (e) {
+        e.preventDefault();
+        document.getElementById('form-status').hidden = false;
+      });
+
+      var mobileBtn = document.getElementById('mobile-menu-btn');
+      var mobileMenu = document.getElementById('mobile-menu');
+      if (mobileBtn && mobileMenu) {
+        mobileBtn.addEventListener('click', function () { mobileMenu.hidden = !mobileMenu.hidden; });
+      }
+    })();
+  </script>
+
+
+  <script src="js/stitch-video.js" defer></script>
+</body></html>

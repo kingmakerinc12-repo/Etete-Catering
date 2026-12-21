@@ -1,0 +1,326 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/jpeg" href="assets/images/logo.jpg">
+  <link rel="preconnect" href="https://res.cloudinary.com" crossorigin>
+  <title>Menu — Etete Catering</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#9E3B24',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#F7E2DC',
+        'on-primary-container': '#5C1D0E',
+        'secondary': '#2F4838',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#DCE8E0',
+        'on-secondary-container': '#1E3125',
+        'accent': '#C88A2B',
+        'on-accent': '#1C1917',
+        'accent-container': '#F8ECD5',
+        'on-accent-container': '#4A3107',
+        'surface': '#FAF7F2',
+        'on-surface': '#1C1917',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F6F2EA',
+        'surface-container': '#F2ECE1',
+        'surface-container-high': '#EBE4D6',
+        'on-surface-variant': '#57534E',
+        'outline': '#787169',
+        'outline-variant': '#E5DEC9',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'success': '#2F4838',
+        'on-success': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Yrsa"', 'sans-serif'],
+        'headline': ['"Yrsa"', 'sans-serif'],
+        'title': ['"Lato"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&amp;family=Noto+Sans+Ethiopic:wght@400;600;700&amp;family=Red+Hat+Mono:wght@500&amp;family=Yrsa:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    body { font-family: 'Lato', 'Noto Sans Ethiopic', sans-serif; }
+    .font-display, .font-headline { font-family: 'Yrsa', 'Noto Sans Ethiopic', serif; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Persistent Top Header -->
+  <header class="sticky top-0 z-40 bg-surface border-b border-outline-variant">
+    <div class="max-w-7xl mx-auto px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md">
+      <a href="index.html" class="flex items-center gap-gutter-sm shrink-0">
+        <img src="assets/images/logo.jpg" alt="Etete Catering logo" class="w-11 h-11 rounded-full object-cover shrink-0 border border-outline-variant">
+        <span data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface leading-tight">Etete Catering</span>
+      </a>
+
+      <nav aria-label="Primary" class="hidden md:flex items-center gap-gutter-lg">
+        <a href="index.html" data-i18n="nav_home" class="font-label text-label-lg text-on-surface-variant hover:text-primary py-1 transition-colors duration-state-change">Home</a>
+        <a href="how-we-cook.html" data-i18n="nav_cook" class="font-label text-label-lg text-on-surface-variant hover:text-primary py-1 transition-colors duration-state-change">How We Cook</a>
+        <a href="menu.html" data-i18n="nav_menu" class="font-label text-label-lg text-primary border-b-2 border-primary py-1">Menu</a>
+        <a href="contact-locations.html" data-i18n="nav_contact" class="font-label text-label-lg text-on-surface-variant hover:text-primary py-1 transition-colors duration-state-change">Contact</a>
+      </nav>
+
+      <div class="flex items-center gap-gutter-sm shrink-0">
+        <div role="group" aria-label="Language selector" class="inline-flex items-center rounded-full bg-surface-container border border-outline-variant p-0.5">
+          <button type="button" data-lang-btn="en" class="lang-btn px-2.5 py-1 rounded-full font-label text-label-sm bg-primary text-on-primary transition-colors duration-state-change">EN</button>
+          <button type="button" data-lang-btn="am" class="lang-btn px-2.5 py-1 rounded-full font-label text-label-sm text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">አማ</button>
+          <button type="button" data-lang-btn="om" class="lang-btn px-2.5 py-1 rounded-full font-label text-label-sm text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">OM</button>
+        </div>
+
+        <a href="contact-locations.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="hidden sm:inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-2.5 rounded bg-primary text-on-primary font-label text-label-lg hover:opacity-95 transition-colors duration-state-change">
+          <span data-design-text-token="label-lg" data-i18n="cta_contact">Get in Touch</span>
+        </a>
+
+        <button type="button" id="mobile-menu-btn" aria-label="Toggle navigation menu" class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded border border-outline-variant bg-surface-container-lowest text-on-surface">
+          <span class="material-symbols-outlined" aria-hidden="true">menu</span>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-menu" hidden class="md:hidden border-t border-outline-variant bg-surface-container-lowest px-gutter-lg py-gutter-md">
+      <nav class="flex flex-col gap-gutter-sm">
+        <a href="index.html" data-i18n="nav_home" class="font-label text-label-lg text-on-surface-variant py-2">Home</a>
+        <a href="how-we-cook.html" data-i18n="nav_cook" class="font-label text-label-lg text-on-surface-variant py-2">How We Cook</a>
+        <a href="menu.html" data-i18n="nav_menu" class="font-label text-label-lg text-primary py-2">Menu</a>
+        <a href="contact-locations.html" data-i18n="nav_contact" class="font-label text-label-lg text-on-surface-variant py-2">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="flex-1">
+    <!-- Coming Soon Showcase Header -->
+    <section class="max-w-7xl mx-auto px-gutter-lg pt-12 pb-8">
+      <div class="flex flex-col items-start gap-gutter-md max-w-3xl">
+        <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center px-3 py-1 rounded-full bg-accent-container text-on-accent-container font-label text-label-sm">
+          <span data-design-text-token="label-sm" data-i18n="status_badge">Updating Soon</span>
+        </span>
+        <h1 data-design-text-token="display-lg" data-i18n="menu_title" class="font-display text-display-lg-mobile md:text-display-lg text-on-surface text-balance">
+          Menus &amp; Daily Favorites — Updating Soon
+        </h1>
+        <p data-design-text-token="body-lg" data-i18n="menu_copy" class="font-body text-body-lg text-on-surface-variant text-pretty">
+          We’re putting the finishing touches on our menu showcase so you can easily browse our regular meals, injera, and bread options ahead of time. Check back soon—or reach out directly if you’re looking for details on upcoming service locations.
+        </p>
+      </div>
+    </section>
+
+    <!-- 3 Menu Category Preview Cards -->
+    <section class="max-w-7xl mx-auto px-gutter-lg py-8">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+        <!-- Complete Meals -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-container-lowest border border-outline-variant rounded-lg overflow-hidden flex flex-col justify-between h-full">
+          <div>
+            <img src="assets/images/stitch/menu/image_1.png" alt="Complete Daily Meals" class="w-full aspect-[4/3] object-cover">
+            <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Complete Meals</h2>
+                <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-accent-container text-on-accent-container font-label text-label-sm">
+                  <span data-design-text-token="label-sm">Updating Soon</span>
+                </span>
+              </div>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+                Balanced everyday plates prepared with clean ingredients, consistent portions, and fair pricing for workers, students, and families.
+              </p>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-secondary">
+                Transparent everyday pricing · 20,000+ meals daily
+              </p>
+            </div>
+          </div>
+          <footer class="px-gutter-lg py-gutter-md border-t border-outline-variant">
+            <a href="contact-locations.html" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-primary hover:underline">
+              <span data-design-text-token="label-lg">Inquire for Daily Locations</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </a>
+          </footer>
+        </article>
+
+        <!-- Injera -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-container-lowest border border-outline-variant rounded-lg overflow-hidden flex flex-col justify-between h-full">
+          <div>
+            <img src="assets/images/stitch/menu/image_2.png" alt="Fresh Teff Injera" class="w-full aspect-[4/3] object-cover">
+            <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Injera</h2>
+                <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-accent-container text-on-accent-container font-label text-label-sm">
+                  <span data-design-text-token="label-sm">Updating Soon</span>
+                </span>
+              </div>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+                Soft, evenly fermented teff injera baked daily in hygienic kitchens with reliable weight and texture for households and bulk orders.
+              </p>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-secondary">
+                Transparent everyday pricing · 20,000+ injera daily
+              </p>
+            </div>
+          </div>
+          <footer class="px-gutter-lg py-gutter-md border-t border-outline-variant">
+            <a href="contact-locations.html" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-primary hover:underline">
+              <span data-design-text-token="label-lg">Inquire for Daily Locations</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </a>
+          </footer>
+        </article>
+
+        <!-- Bread -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-container-lowest border border-outline-variant rounded-lg overflow-hidden flex flex-col justify-between h-full">
+          <div>
+            <img src="assets/images/stitch/menu/image_3.png" alt="Fresh Daily Bread" class="w-full aspect-[4/3] object-cover">
+            <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Bread</h2>
+                <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-accent-container text-on-accent-container font-label text-label-sm">
+                  <span data-design-text-token="label-sm">Updating Soon</span>
+                </span>
+              </div>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+                Freshly baked morning loaves made with low-contact dough preparation and consistent portion weights for everyday routines.
+              </p>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-secondary">
+                Transparent everyday pricing · 6,000+ loaves daily
+              </p>
+            </div>
+          </div>
+          <footer class="px-gutter-lg py-gutter-md border-t border-outline-variant">
+            <a href="contact-locations.html" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-primary hover:underline">
+              <span data-design-text-token="label-lg">Inquire for Daily Locations</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </a>
+          </footer>
+        </article>
+      </div>
+    </section>
+
+    <!-- Pricing Transparency & Direct Inquiry Flow -->
+    <section class="max-w-7xl mx-auto px-gutter-lg py-12 lg:py-section border-t border-outline-variant">
+      <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-xs max-w-2xl">
+          <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Fair, Honest Everyday Pricing</h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+            Our upcoming menu will publish clear prices and portion details for every item. Need immediate details for Bishoftu or Dukem? Reach out to our team directly.
+          </p>
+        </div>
+        <a href="contact-locations.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-primary text-on-primary font-label text-label-lg hover:opacity-95 shrink-0">
+          <span data-design-text-token="label-lg" data-i18n="cta_contact">Get in Touch</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    (function () {
+      var translations = {
+        en: {
+          nav_home: "Home", nav_cook: "How We Cook", nav_menu: "Menu", nav_contact: "Contact", cta_contact: "Get in Touch",
+          status_badge: "Updating Soon",
+          menu_title: "Menus & Daily Favorites — Updating Soon",
+          menu_copy: "We’re putting the finishing touches on our menu showcase so you can easily browse our regular meals, injera, and bread options ahead of time. Check back soon—or reach out directly if you’re looking for details on upcoming service locations."
+        },
+        am: {
+          nav_home: "መነሻ", nav_cook: "አዘገጃጀታችን", nav_menu: "ምግብ ዝርዝር", nav_contact: "ያግኙን", cta_contact: "ያግኙን",
+          status_badge: "በቅርቡ ይዘምናል",
+          menu_title: "ምግብ ዝርዝር እና የየቀኑ ተወዳጆች — በቅርቡ ይዘምናል",
+          menu_copy: "የየቀኑ ምግቦቻችንን፣ እንጀራ እና ዳቦ አማራጮችን በቀላሉ እንዲመለከቱ የምግብ ዝርዝር ገጻችንን በማጠናቀቅ ላይ ነን። በቅርቡ ተመልሰው ይጎብኙን—ወይም ስለሚመጡ የአገልግሎት ቦታዎች ዝርዝር መረጃ ከፈለጉ በቀጥታ ያግኙን።"
+        },
+        om: {
+          nav_home: "Fuula Duraa", nav_cook: "Akkaataa Qophii", nav_menu: "Tarree Nyaataa", nav_contact: "Nu Quunnamaa", cta_contact: "Nu Quunnamaa",
+          status_badge: "Yeroo Dhiyootti Haaromfama",
+          menu_title: "Tarree Nyaataa fi Filannoo Guyyaa — Yeroo Dhiyootti",
+          menu_copy: "Filannoo nyaata guyyaa, buddeena fi daabboo keenyaa salphaatti akka ilaaltaniif qopheessaa jirra. Yeroo dhiyootti deebi'aa ilaalaa—yookaan odeeffannoo bakka tajaajilaaf kallattiin nu quunnamaa."
+        }
+      };
+
+      document.querySelectorAll('[data-lang-btn]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var lang = btn.getAttribute('data-lang-btn');
+          var dict = translations[lang] || translations.en;
+          document.querySelectorAll('[data-i18n]').forEach(function (el) {
+            var k = el.getAttribute('data-i18n');
+            if (dict[k]) el.textContent = dict[k];
+          });
+          document.querySelectorAll('[data-lang-btn]').forEach(function (b) {
+            var active = b.getAttribute('data-lang-btn') === lang;
+            if (b.closest('header')) {
+              b.className = active
+                ? 'lang-btn px-2.5 py-1 rounded-full font-label text-label-sm bg-primary text-on-primary transition-colors duration-state-change'
+                : 'lang-btn px-2.5 py-1 rounded-full font-label text-label-sm text-on-surface-variant hover:text-on-surface transition-colors duration-state-change';
+            }
+          });
+        });
+      });
+
+      var mobileBtn = document.getElementById('mobile-menu-btn');
+      var mobileMenu = document.getElementById('mobile-menu');
+      if (mobileBtn && mobileMenu) {
+        mobileBtn.addEventListener('click', function () { mobileMenu.hidden = !mobileMenu.hidden; });
+      }
+    })();
+  </script>
+
+
+  <script src="js/stitch-video.js" defer></script>
+</body></html>

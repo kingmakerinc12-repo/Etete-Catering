@@ -1,0 +1,402 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/jpeg" href="assets/images/logo.jpg">
+  <link rel="preconnect" href="https://res.cloudinary.com" crossorigin>
+  <title>How We Cook &amp; Kitchen Standards — Etete Catering</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#9E3B24',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#F7E2DC',
+        'on-primary-container': '#5C1D0E',
+        'secondary': '#2F4838',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#DCE8E0',
+        'on-secondary-container': '#1E3125',
+        'accent': '#C88A2B',
+        'on-accent': '#1C1917',
+        'accent-container': '#F8ECD5',
+        'on-accent-container': '#4A3107',
+        'surface': '#FAF7F2',
+        'on-surface': '#1C1917',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F6F2EA',
+        'surface-container': '#F2ECE1',
+        'surface-container-high': '#EBE4D6',
+        'on-surface-variant': '#57534E',
+        'outline': '#787169',
+        'outline-variant': '#E5DEC9',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'success': '#2F4838',
+        'on-success': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Yrsa"', 'sans-serif'],
+        'headline': ['"Yrsa"', 'sans-serif'],
+        'title': ['"Lato"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&amp;family=Noto+Sans+Ethiopic:wght@400;600;700&amp;family=Red+Hat+Mono:wght@500&amp;family=Yrsa:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    body { font-family: 'Lato', 'Noto Sans Ethiopic', sans-serif; }
+    .font-display, .font-headline { font-family: 'Yrsa', 'Noto Sans Ethiopic', serif; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Persistent Top Header -->
+  <header class="sticky top-0 z-40 bg-surface border-b border-outline-variant">
+    <div class="max-w-7xl mx-auto px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md">
+      <a href="index.html" class="flex items-center gap-gutter-sm shrink-0">
+        <img src="assets/images/logo.jpg" alt="Etete Catering logo" class="w-11 h-11 rounded-full object-cover shrink-0 border border-outline-variant">
+        <span data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface leading-tight">Etete Catering</span>
+      </a>
+
+      <nav aria-label="Primary" class="hidden md:flex items-center gap-gutter-lg">
+        <a href="index.html" data-i18n="nav_home" class="font-label text-label-lg text-on-surface-variant hover:text-primary py-1 transition-colors duration-state-change">Home</a>
+        <a href="how-we-cook.html" data-i18n="nav_cook" class="font-label text-label-lg text-primary border-b-2 border-primary py-1">How We Cook</a>
+        <a href="menu.html" data-i18n="nav_menu" class="font-label text-label-lg text-on-surface-variant hover:text-primary py-1 transition-colors duration-state-change">Menu</a>
+        <a href="contact-locations.html" data-i18n="nav_contact" class="font-label text-label-lg text-on-surface-variant hover:text-primary py-1 transition-colors duration-state-change">Contact</a>
+      </nav>
+
+      <div class="flex items-center gap-gutter-sm shrink-0">
+        <div role="group" aria-label="Language selector" class="inline-flex items-center rounded-full bg-surface-container border border-outline-variant p-0.5">
+          <button type="button" data-lang-btn="en" class="lang-btn px-2.5 py-1 rounded-full font-label text-label-sm bg-primary text-on-primary transition-colors duration-state-change">EN</button>
+          <button type="button" data-lang-btn="am" class="lang-btn px-2.5 py-1 rounded-full font-label text-label-sm text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">አማ</button>
+          <button type="button" data-lang-btn="om" class="lang-btn px-2.5 py-1 rounded-full font-label text-label-sm text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">OM</button>
+        </div>
+
+        <a href="contact-locations.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="hidden sm:inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-2.5 rounded bg-primary text-on-primary font-label text-label-lg hover:opacity-95 transition-colors duration-state-change">
+          <span data-design-text-token="label-lg" data-i18n="cta_contact">Get in Touch</span>
+        </a>
+
+        <button type="button" id="mobile-menu-btn" aria-label="Toggle navigation menu" class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded border border-outline-variant bg-surface-container-lowest text-on-surface">
+          <span class="material-symbols-outlined" aria-hidden="true">menu</span>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-menu" hidden class="md:hidden border-t border-outline-variant bg-surface-container-lowest px-gutter-lg py-gutter-md">
+      <nav class="flex flex-col gap-gutter-sm">
+        <a href="index.html" data-i18n="nav_home" class="font-label text-label-lg text-on-surface-variant py-2">Home</a>
+        <a href="how-we-cook.html" data-i18n="nav_cook" class="font-label text-label-lg text-primary py-2">How We Cook</a>
+        <a href="menu.html" data-i18n="nav_menu" class="font-label text-label-lg text-on-surface-variant py-2">Menu</a>
+        <a href="contact-locations.html" data-i18n="nav_contact" class="font-label text-label-lg text-on-surface-variant py-2">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="flex-1">
+    <!-- Page Header -->
+    <section class="max-w-7xl mx-auto px-gutter-lg pt-12 pb-8">
+      <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center gap-gutter-xs px-3 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label text-label-sm mb-gutter-md">
+        <span class="material-symbols-outlined text-label-md" aria-hidden="true">verified_user</span>
+        <span data-design-text-token="label-sm">Food Safety &amp; Operational Standards</span>
+      </span>
+      <h1 data-design-text-token="display-lg" data-i18n="page_title" class="font-display text-display-lg-mobile md:text-display-lg text-on-surface text-balance max-w-3xl">
+        How We Cook &amp; Kitchen Standards
+      </h1>
+      <p data-design-text-token="body-lg" data-i18n="page_sub" class="font-body text-body-lg text-on-surface-variant text-pretty max-w-2xl mt-gutter-sm">
+        From low-contact preparation equipment to cold-chain transport and backup power, every step is designed for clean, dependable daily meals.
+      </p>
+    </section>
+
+    <!-- Integrated Background Video Section ("Featured Process") -->
+    <section id="kitchen-video-section" class="group relative overflow-hidden bg-on-surface">
+      <style>
+        #kitchen-video-section:hover .kitchen-scrim,
+        #kitchen-video-section.kitchen-active .kitchen-scrim {
+          opacity: 0;
+        }
+        #kitchen-video-section:hover .kitchen-copy,
+        #kitchen-video-section.kitchen-active .kitchen-copy {
+          opacity: 0;
+          pointer-events: none;
+        }
+      </style>
+
+      <!-- Full-Bleed Autoplay Background Video -->
+      <video id="stage-video" autoplay muted loop playsinline poster="https://lh3.googleusercontent.com/aida/ALJJyrA6DJX9rz70uqiJ8g6kkd0w0Fh07bQB6zP27Nf4MrK02GCYBNbuHQRQCEmRiJmyuujDEmzwkkaIvMc5zupOXKQ42Sp0ajCqpYzLeiVzg_XEwTA-Wdc1EsD_2PE1oXLz2wC_gbQThEQ7IjrM7SCbBcwBp6BHR4u7svTotMTffT8QlouFAOO-KBXqIzzXqd1eDWTMP6zropZaG4CnWT9m0z__qu6hrECmRcUMZ6BeQd4mocqu-btD0esvTeF75lQ" aria-label="Etete Catering kitchen quality checks" class="absolute inset-0 w-full h-full object-cover" data-stitch-original-poster="41b2ef860e37b838===../../images/kitchen_video_poster.jpg"></video>
+
+      <!-- Directional Scrim: Dims on hover/touch so the kitchen video brightens -->
+      <div class="kitchen-scrim absolute inset-0 bg-on-surface/80 lg:bg-gradient-to-r lg:from-on-surface/95 lg:via-on-surface/80 lg:to-on-surface/25 pointer-events-none transition-opacity duration-surface-enter ease-surface-enter" aria-hidden="true"></div>
+
+      <!-- Integrated Content -->
+      <div class="relative z-10 max-w-7xl mx-auto px-gutter-lg py-16 lg:py-24">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="kitchen-copy lg:col-span-7 flex flex-col gap-gutter-md transition-opacity duration-surface-enter ease-surface-enter">
+            <span id="stage-badge" data-design-text-token="label-md" class="font-label text-label-md text-primary-container uppercase">Daily Quality Checks · 02:30</span>
+            <h2 id="stage-title" data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-surface text-balance">
+              Daily Health &amp; Quality Checks
+            </h2>
+            <p id="stage-desc" data-design-text-token="body-lg" class="font-body text-body-lg text-surface/90 text-pretty max-w-prose">
+              Automated and low-contact prep equipment reduces bare-hand handling across every batch, while dedicated food-safety staff verify ingredient freshness and cooking temperatures before dispatch.
+            </p>
+
+            <!-- Process Pillars Integrated Over the Scrim -->
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-md pt-gutter-sm">
+              <div class="flex items-start gap-gutter-sm p-gutter-md rounded-md bg-on-surface/65 border border-surface/15">
+                <span class="material-symbols-outlined text-accent mt-0.5" aria-hidden="true">precision_manufacturing</span>
+                <div>
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-surface">Low-Contact Prep</h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-surface/80">Stainless-steel mixing, dough, and portioning lines minimize bare-hand contact.</p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-gutter-sm p-gutter-md rounded-md bg-on-surface/65 border border-surface/15">
+                <span class="material-symbols-outlined text-accent mt-0.5" aria-hidden="true">thermostat</span>
+                <div>
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-surface">Cold Storage</h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-surface/80">Temperature-controlled storage and sealed thermal containers protect freshness.</p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-gutter-sm p-gutter-md rounded-md bg-on-surface/65 border border-surface/15">
+                <span class="material-symbols-outlined text-accent mt-0.5" aria-hidden="true">bolt</span>
+                <div>
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-surface">Backup Power</h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-surface/80">On-site generators keep cold rooms, ovens, and prep lines running nonstop.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right 5 Columns: Unobstructed Kitchen Background Breathing Room -->
+          <div class="hidden lg:block lg:col-span-5" aria-hidden="true"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Switchable Video Clips / Process Gallery -->
+    <section class="max-w-7xl mx-auto px-gutter-lg py-12 lg:py-section border-t border-outline-variant flex flex-col gap-gutter-lg">
+      <div>
+        <span data-design-text-token="label-md" class="font-label text-label-md text-secondary uppercase">Kitchen Stories</span>
+        <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface">Select a Process Clip to Watch</h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+        <div role="button" tabindex="0" data-clip="checks" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="clip-card bg-surface-container-lowest border-2 border-primary rounded-lg overflow-hidden flex flex-col cursor-pointer transition-colors duration-state-change">
+          <img src="assets/images/stitch/how-we-cook/image_1.png" alt="Daily Quality Checks" class="w-full h-44 object-cover">
+          <div class="p-gutter-lg flex flex-col gap-gutter-xs flex-1">
+            <span data-design-text-token="label-sm" class="font-mono text-label-sm text-primary tabular-nums">02:30 · Now Playing</span>
+            <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Daily Quality Checks</h3>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">How our health-control staff inspect raw grains, spices, and cooking lines every morning.</p>
+          </div>
+        </div>
+
+        <div role="button" tabindex="0" data-clip="injera" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="clip-card bg-surface-container-lowest border border-outline-variant hover:border-primary rounded-lg overflow-hidden flex flex-col cursor-pointer transition-colors duration-state-change">
+          <img src="assets/images/stitch/how-we-cook/image_2.png" alt="Injera and Bread Craft" class="w-full h-44 object-cover">
+          <div class="p-gutter-lg flex flex-col gap-gutter-xs flex-1">
+            <span data-design-text-token="label-sm" class="font-mono text-label-sm text-on-surface-variant tabular-nums">02:15 · Kitchen Story</span>
+            <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Injera &amp; Bread Craft</h3>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Producing 20,000+ soft teff injera and 6,000+ loaves of daily bread with consistent texture.</p>
+          </div>
+        </div>
+
+        <div role="button" tabindex="0" data-clip="coldchain" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="clip-card bg-surface-container-lowest border border-outline-variant hover:border-primary rounded-lg overflow-hidden flex flex-col cursor-pointer transition-colors duration-state-change">
+          <img src="assets/images/stitch/how-we-cook/image_3.png" alt="Cold Chain and Safe Delivery" class="w-full h-44 object-cover">
+          <div class="p-gutter-lg flex flex-col gap-gutter-xs flex-1">
+            <span data-design-text-token="label-sm" class="font-mono text-label-sm text-on-surface-variant tabular-nums">01:50 · Kitchen Story</span>
+            <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Cold Chain &amp; Safe Delivery</h3>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Walk-in cold storage and insulated transport linking our Dukem and Bishoftu hubs.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Team & Craft Section (192-Person Team) -->
+    <section class="max-w-7xl mx-auto px-gutter-lg py-12 lg:py-section border-t border-outline-variant">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+        <div class="lg:col-span-6">
+          <div class="rounded-lg overflow-hidden border border-outline-variant bg-surface-container-lowest">
+            <img src="assets/images/stitch/how-we-cook/image_4.png" alt="Etete Catering 192-person culinary and food-safety team" class="w-full aspect-video object-cover">
+          </div>
+        </div>
+        <div class="lg:col-span-6 flex flex-col gap-gutter-md">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-secondary uppercase">192-Person Team</span>
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface">
+            Skilled Hands Across Dukem &amp; Bishoftu
+          </h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+            Behind every meal is a 192-person workforce—experienced chefs, injera bakers, food and health control specialists, and welcoming service crews—working together so communities eat well every day.
+          </p>
+          <div class="grid grid-cols-2 gap-gutter-md pt-gutter-sm border-t border-outline-variant">
+            <div>
+              <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface block">Chefs &amp; Injera Bakers</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Consistent taste and daily staple craft</span>
+            </div>
+            <div>
+              <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface block">Health &amp; Service Crews</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Quality checks and warm community service</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script data-stitch-original-script="41b2ef860e37b838===../../images/kitchen_video_poster.jpg|||43d6804fa220bcac===../../images/injera_bread_craft.jpg|||38cf5672006ded06===../../images/cold_chain_delivery.jpg">
+    (function () {
+      var clips = {
+        checks: {
+          poster: "https://lh3.googleusercontent.com/aida/ALJJyrA6DJX9rz70uqiJ8g6kkd0w0Fh07bQB6zP27Nf4MrK02GCYBNbuHQRQCEmRiJmyuujDEmzwkkaIvMc5zupOXKQ42Sp0ajCqpYzLeiVzg_XEwTA-Wdc1EsD_2PE1oXLz2wC_gbQThEQ7IjrM7SCbBcwBp6BHR4u7svTotMTffT8QlouFAOO-KBXqIzzXqd1eDWTMP6zropZaG4CnWT9m0z__qu6hrECmRcUMZ6BeQd4mocqu-btD0esvTeF75lQ",
+          badge: "Daily Quality Checks · 02:30",
+          time: "00:00 / 02:30",
+          title: "Daily Health & Quality Checks",
+          desc: "Automated and low-contact prep equipment reduces bare-hand handling across every batch, while dedicated food-safety staff verify ingredient freshness and cooking temperatures before dispatch."
+        },
+        injera: {
+          poster: "https://lh3.googleusercontent.com/aida/ALJJyrBloEKMjqYWe0fBjp-giv2q7vNUsUApzLBv-gambCCJEyBOKoXvD8tkNHIT10EQvXtjGyQzDKR-nJePShoNbfSKGT8K8qnUhYMkkVsd-qV4RFrU4wakXjzOs_pIxPsmixCSXAIXi6yR1krrO0XS_xDiCRavtBQFTQj3_zOaVJI0C4GUcMhh0a1CrnoYpPA8i0ruJP78kqAGEy0ChAmR6Ue2t4_xjGlTrf88a1hNCI4zJFAhqZblp1o-P_cA",
+          badge: "Injera & Bread Craft · 02:15",
+          time: "00:00 / 02:15",
+          title: "Injera & Bread Craft",
+          desc: "Our bakers prepare over 20,000 soft teff injera and 6,000 loaves of bread daily using standardized fermentation, temperature-controlled baking, and hygienic cooling racks."
+        },
+        coldchain: {
+          poster: "https://lh3.googleusercontent.com/aida/ALJJyrBNNOXdnQ-_PZB5Q0VowZMIffgUNkYijR6D_7xVN1H3faKnr90uA7ihRZ9ITsX9sWzm5kGHFALEMNWxN729HGJOpLne4qBm9ZFLuv0TYhV2eHdt_6CwMojgh6clIHUy8jo7XXSOWmMxc8iaiu1UlzswAdSYIe6vYceE-3jSrqoaRJZVV2A20dWCWZmtgcmnncfCGj20c1gatZ_pHYVrDF_a8VoR0dk96dqZbXNli2FaIFNtaN21KKHXC8eHhg",
+          badge: "Cold Chain & Safe Delivery · 01:50",
+          time: "00:00 / 01:50",
+          title: "Cold Chain & Safe Delivery",
+          desc: "Walk-in cold rooms and insulated transport containers protect ingredients and prepared meals from our central kitchen to service points in Dukem and Bishoftu."
+        }
+      };
+
+      document.querySelectorAll('.clip-card').forEach(function (card) {
+        function selectClip() {
+          var key = card.getAttribute('data-clip');
+          var data = clips[key];
+          if (!data) return;
+          document.getElementById('stage-video').poster = data.poster;
+          document.getElementById('stage-badge').textContent = data.badge;
+          document.getElementById('stage-title').textContent = data.title;
+          document.getElementById('stage-desc').textContent = data.desc;
+          document.querySelectorAll('.clip-card').forEach(function (c) {
+            c.classList.remove('border-2', 'border-primary');
+            c.classList.add('border', 'border-outline-variant');
+          });
+          card.classList.remove('border', 'border-outline-variant');
+          card.classList.add('border-2', 'border-primary');
+        }
+        card.addEventListener('click', selectClip);
+        card.addEventListener('keydown', function (e) {
+          if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); selectClip(); }
+        });
+      });
+
+      var kitchenSection = document.getElementById('kitchen-video-section');
+      if (kitchenSection) {
+        kitchenSection.addEventListener('pointerdown', function (e) {
+          if (e.pointerType === 'touch' && !e.target.closest('a, button')) {
+            kitchenSection.classList.toggle('kitchen-active');
+          }
+        });
+        document.addEventListener('pointerdown', function (e) {
+          if (e.pointerType === 'touch' && !kitchenSection.contains(e.target)) {
+            kitchenSection.classList.remove('kitchen-active');
+          }
+        });
+      }
+
+      var translations = {
+        en: { nav_home: "Home", nav_cook: "How We Cook", nav_menu: "Menu", nav_contact: "Contact", cta_contact: "Get in Touch", page_title: "How We Cook & Kitchen Standards", page_sub: "From low-contact preparation equipment to cold-chain transport and backup power, every step is designed for clean, dependable daily meals." },
+        am: { nav_home: "መነሻ", nav_cook: "አዘገጃጀታችን", nav_menu: "ምግብ ዝርዝር", nav_contact: "ያግኙን", cta_contact: "ያግኙን", page_title: "አዘገጃጀታችን እና የወጥ ቤት ደረጃዎች", page_sub: "ከዘመናዊ የዝግጅት መሳሪያዎች እስከ ቀዝቃዛ ማከማቻ እና ተጠባባቂ ሃይል ድረስ እያንዳንዱ እርምጃ ለንጹህ ምግብ የተዘጋጀ ነው።" },
+        om: { nav_home: "Fuula Duraa", nav_cook: "Akkaataa Qophii", nav_menu: "Tarree Nyaataa", nav_contact: "Nu Quunnamaa", cta_contact: "Nu Quunnamaa", page_title: "Akkaataa Qophii fi Sadarkaa Qulqullinaa", page_sub: "Meeshaalee qophii ammayyaa irraa hanga kuusaa qorraa fi humna elektirikii itti fufiinsa qabuutti, tarkaanfiin hundi nyaata qulqulluuf qophaa'e." }
+      };
+
+      document.querySelectorAll('[data-lang-btn]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var lang = btn.getAttribute('data-lang-btn');
+          var dict = translations[lang] || translations.en;
+          document.querySelectorAll('[data-i18n]').forEach(function (el) {
+            var k = el.getAttribute('data-i18n');
+            if (dict[k]) el.textContent = dict[k];
+          });
+          document.querySelectorAll('[data-lang-btn]').forEach(function (b) {
+            var active = b.getAttribute('data-lang-btn') === lang;
+            if (b.closest('header')) {
+              b.className = active
+                ? 'lang-btn px-2.5 py-1 rounded-full font-label text-label-sm bg-primary text-on-primary transition-colors duration-state-change'
+                : 'lang-btn px-2.5 py-1 rounded-full font-label text-label-sm text-on-surface-variant hover:text-on-surface transition-colors duration-state-change';
+            }
+          });
+        });
+      });
+
+      var mobileBtn = document.getElementById('mobile-menu-btn');
+      var mobileMenu = document.getElementById('mobile-menu');
+      if (mobileBtn && mobileMenu) {
+        mobileBtn.addEventListener('click', function () { mobileMenu.hidden = !mobileMenu.hidden; });
+      }
+    })();
+  </script>
+
+
+  <script src="js/stitch-video.js" defer></script>
+</body></html>
