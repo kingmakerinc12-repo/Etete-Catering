@@ -139,19 +139,39 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           <span data-design-text-token="label-lg" data-i18n="cta_contact">Get in Touch</span>
         </a>
 
-        <button type="button" id="mobile-menu-btn" aria-label="Toggle navigation menu" class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded border border-outline-variant bg-surface-container-lowest text-on-surface">
-          <span class="material-symbols-outlined" aria-hidden="true">menu</span>
+        <button type="button" id="mobile-menu-btn" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-menu" class="md:hidden inline-flex flex-col items-center justify-center gap-1.5 w-11 h-11 rounded-md border border-outline-variant bg-surface-container-lowest text-on-surface hover:border-primary transition-colors duration-state-change">
+          <span class="hamburger-line w-5 h-0.5 bg-on-surface rounded-full transition-transform duration-200"></span>
+          <span class="hamburger-line w-5 h-0.5 bg-on-surface rounded-full transition-opacity duration-200"></span>
+          <span class="hamburger-line w-5 h-0.5 bg-on-surface rounded-full transition-transform duration-200"></span>
         </button>
       </div>
     </div>
 
     <!-- Mobile Navigation Drawer -->
-    <div id="mobile-menu" hidden class="md:hidden border-t border-outline-variant bg-surface-container-lowest px-gutter-lg py-gutter-md">
-      <nav class="flex flex-col gap-gutter-sm">
-        <a href="#home" data-i18n="nav_home" class="font-label text-label-lg text-primary py-2">Home</a>
-        <a href="#how-we-cook" data-i18n="nav_cook" class="font-label text-label-lg text-on-surface-variant py-2">How We Cook</a>
-        <a href="#menu" data-i18n="nav_menu" class="font-label text-label-lg text-on-surface-variant py-2">Menu</a>
-        <a href="#contact" data-i18n="nav_contact" class="font-label text-label-lg text-on-surface-variant py-2">Contact</a>
+    <div id="mobile-menu" hidden class="md:hidden border-t border-outline-variant bg-surface/95 backdrop-blur-md px-gutter-lg py-gutter-lg shadow-sm">
+      <nav class="flex flex-col gap-gutter-xs" aria-label="Mobile navigation">
+        <a href="#home" data-mobile-link class="flex items-center gap-gutter-sm px-gutter-md py-3 rounded-md font-label text-label-lg text-primary bg-primary-container/50">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">home</span>
+          <span data-i18n="nav_home">Home</span>
+        </a>
+        <a href="#how-we-cook" data-mobile-link class="flex items-center gap-gutter-sm px-gutter-md py-3 rounded-md font-label text-label-lg text-on-surface-variant hover:bg-surface-container hover:text-primary transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">restaurant</span>
+          <span data-i18n="nav_cook">How We Cook</span>
+        </a>
+        <a href="#menu" data-mobile-link class="flex items-center gap-gutter-sm px-gutter-md py-3 rounded-md font-label text-label-lg text-on-surface-variant hover:bg-surface-container hover:text-primary transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">menu_book</span>
+          <span data-i18n="nav_menu">Menu</span>
+        </a>
+        <a href="#contact" data-mobile-link class="flex items-center gap-gutter-sm px-gutter-md py-3 rounded-md font-label text-label-lg text-on-surface-variant hover:bg-surface-container hover:text-primary transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">location_on</span>
+          <span data-i18n="nav_contact">Contact</span>
+        </a>
+        <div class="pt-gutter-sm mt-gutter-xs border-t border-outline-variant">
+          <a href="#contact" data-mobile-link class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-md bg-primary text-on-primary font-label text-label-lg hover:opacity-95 transition-colors duration-state-change">
+            <span data-i18n="cta_contact">Get in Touch</span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+          </a>
+        </div>
       </nav>
     </div>
   </header>
@@ -874,8 +894,28 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       var mobileBtn = document.getElementById('mobile-menu-btn');
       var mobileMenu = document.getElementById('mobile-menu');
       if (mobileBtn && mobileMenu) {
+        function setMobileMenu(open) {
+          mobileMenu.hidden = !open;
+          mobileBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+          var lines = mobileBtn.querySelectorAll('.hamburger-line');
+          if (lines.length === 3) {
+            lines[0].style.transform = open ? 'translateY(8px) rotate(45deg)' : '';
+            lines[1].style.opacity = open ? '0' : '1';
+            lines[2].style.transform = open ? 'translateY(-8px) rotate(-45deg)' : '';
+          }
+        }
         mobileBtn.addEventListener('click', function () {
-          mobileMenu.hidden = !mobileMenu.hidden;
+          setMobileMenu(mobileMenu.hidden);
+        });
+        mobileMenu.querySelectorAll('[data-mobile-link]').forEach(function (link) {
+          link.addEventListener('click', function () {
+            setMobileMenu(false);
+          });
+        });
+        document.addEventListener('keydown', function (e) {
+          if (e.key === 'Escape' && !mobileMenu.hidden) {
+            setMobileMenu(false);
+          }
         });
       }
     })();
