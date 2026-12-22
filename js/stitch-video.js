@@ -120,19 +120,19 @@
         title: 'Raw Prep',
         desc: 'Prep begins at 2:00 AM using our 5,000 kg washing/peeling unit and 1,000 kg/hr chopper to ready ingredients for the day’s cooking.'
       },
-      baking: {
+      'injera-baking': {
         publicId: 'video_2026-12-14_10-30-09',
-        badge: '04:00 PM – 02:00 AM · Baking',
+        badge: '04:00 PM – 02:00 AM · Injera & Bread Baking',
         title: 'Injera & Bread Baking',
         desc: 'Overnight baking runs from 4:00 PM to 2:00 AM, turning out 20,000+ soft teff injera and 6,000+ loaves of bread for the next day’s distribution.'
       },
       'bulk-cooking': {
         publicId: 'video_2026-12-14_10-30-13',
-        badge: '02:00 AM – 10:30 AM · Cooking',
+        badge: '02:00 AM – 10:30 AM · Bulk Cooking',
         title: 'Bulk Cooking',
         desc: 'Main dishes, rich stews, and side dishes are cooked in bulk across our production lines through 10:30 AM.'
       },
-      packing: {
+      'packing': {
         publicId: 'video_2026-12-14_10-30-17',
         badge: 'Until 10:30 AM · Packing',
         title: 'Packing',
@@ -140,11 +140,11 @@
       },
       'box-loading': {
         publicId: 'video_2026-12-14_10-30-21',
-        badge: 'By 10:30 AM · Dispatch',
+        badge: 'By 10:30 AM · Insulated Box Loading',
         title: 'Insulated Box Loading',
         desc: 'Packed orders are loaded into 400 insulated boxes and staged for dispatch, wrapping up on schedule by 10:30 AM.'
       },
-      delivery: {
+      'delivery': {
         publicId: 'video_2026-12-14_10-37-00',
         badge: '11:00 AM – 11:45 AM · Delivery',
         title: 'Delivery',
