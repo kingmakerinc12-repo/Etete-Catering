@@ -152,24 +152,65 @@
       }
     };
 
+    function openSquirclePlayer(publicId) {
+      var existing = document.getElementById('clip-squircle-modal');
+      if (existing) existing.remove();
+
+      var backdrop = document.createElement('div');
+      backdrop.id = 'clip-squircle-modal';
+      backdrop.setAttribute('role', 'dialog');
+      backdrop.setAttribute('aria-modal', 'true');
+      backdrop.style.cssText =
+        'position:fixed;inset:0;z-index:9999;display:flex;align-items:center;justify-content:center;padding:16px;background:rgba(0,0,0,0.78);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);';
+
+      var box = document.createElement('div');
+      box.style.cssText =
+        'width:100%;max-width:860px;aspect-ratio:16/9;border-radius:36px;overflow:hidden;background:#000;box-shadow:0 25px 50px -12px rgba(0,0,0,0.6);';
+
+      var vid = document.createElement('video');
+      vid.autoplay = true;
+      vid.muted = true;
+      vid.defaultMuted = true;
+      vid.volume = 0;
+      vid.loop = true;
+      vid.playsInline = true;
+      vid.setAttribute('muted', '');
+      vid.setAttribute('playsinline', '');
+      vid.setAttribute('webkit-playsinline', '');
+      vid.style.cssText = 'width:100%;height:100%;object-fit:cover;display:block;';
+      vid.poster = buildPosterUrl('etete-catering', publicId);
+      vid.src = buildVideoUrl('etete-catering', publicId);
+
+      box.appendChild(vid);
+      backdrop.appendChild(box);
+      document.body.appendChild(backdrop);
+
+      var p = vid.play();
+      if (p && typeof p.catch === 'function') p.catch(function () {});
+
+      function closeModal() {
+        vid.pause();
+        vid.removeAttribute('src');
+        backdrop.remove();
+        document.removeEventListener('keydown', onKeyDown);
+      }
+
+      function onKeyDown(e) {
+        if (e.key === 'Escape') closeModal();
+      }
+
+      box.addEventListener('click', function (e) {
+        e.stopPropagation();
+      });
+      backdrop.addEventListener('click', closeModal);
+      document.addEventListener('keydown', onKeyDown);
+    }
+
     cards.forEach(function (card) {
       function selectClip() {
         var key = card.getAttribute('data-clip');
         var data = clips[key];
         if (!data) return;
-
-        stageVideo.poster = buildPosterUrl('etete-catering', data.publicId);
-        stageVideo.src = buildVideoUrl('etete-catering', data.publicId);
-        stageVideo.load();
-        var p = stageVideo.play();
-        if (p && typeof p.catch === 'function') p.catch(function () {});
-
-        var badgeEl = document.getElementById('stage-badge');
-        var titleEl = document.getElementById('stage-title');
-        var descEl = document.getElementById('stage-desc');
-        if (badgeEl) badgeEl.textContent = data.badge;
-        if (titleEl) titleEl.textContent = data.title;
-        if (descEl) descEl.textContent = data.desc;
 
         cards.forEach(function (c) {
           c.classList.remove('border-2', 'border-primary');
@@ -178,10 +219,7 @@
         card.classList.remove('border', 'border-outline-variant');
         card.classList.add('border-2', 'border-primary');
 
-        var stageSection = document.getElementById('how-we-cook-video-section');
-        if (stageSection) {
-          stageSection.scrollIntoView({ behavior: 'smooth', block: 'center' });
-        }
+        openSquirclePlayer(data.publicId);
       }
 
       card.addEventListener('click', selectClip);
