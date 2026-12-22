@@ -108,8 +108,77 @@
     });
   }
 
+  function initClipCards() {
+    var cards = document.querySelectorAll('.clip-card');
+    var stageVideo = document.getElementById('stage-video');
+    if (!cards.length || !stageVideo) return;
+
+    var clips = {
+      checks: {
+        publicId: 'video_2026-12-14_10-30-04',
+        badge: 'Daily Quality Checks · 01:12',
+        title: 'Daily Health & Quality Checks',
+        desc: 'Automated and low-contact prep equipment reduces bare-hand handling across every batch, while dedicated food-safety staff verify ingredient freshness and cooking temperatures before dispatch.'
+      },
+      injera: {
+        publicId: 'video_2026-12-14_10-30-09',
+        badge: 'Injera & Bread Craft · 00:39',
+        title: 'Injera & Bread Craft',
+        desc: 'Our bakers prepare over 20,000 soft teff injera and 6,000 loaves of bread daily using standardized fermentation, temperature-controlled baking, and hygienic cooling racks.'
+      },
+      coldchain: {
+        publicId: 'video_2026-12-14_10-30-21',
+        badge: 'Cold Chain & Safe Delivery · 01:41',
+        title: 'Cold Chain & Safe Delivery',
+        desc: 'Walk-in cold rooms and insulated transport containers protect ingredients and prepared meals from our central kitchen to service points in Dukem and Bishoftu.'
+      }
+    };
+
+    cards.forEach(function (card) {
+      function selectClip() {
+        var key = card.getAttribute('data-clip');
+        var data = clips[key];
+        if (!data) return;
+
+        stageVideo.poster = buildPosterUrl('etete-catering', data.publicId);
+        stageVideo.src = buildVideoUrl('etete-catering', data.publicId);
+        stageVideo.load();
+        var p = stageVideo.play();
+        if (p && typeof p.catch === 'function') p.catch(function () {});
+
+        var badgeEl = document.getElementById('stage-badge');
+        var titleEl = document.getElementById('stage-title');
+        var descEl = document.getElementById('stage-desc');
+        if (badgeEl) badgeEl.textContent = data.badge;
+        if (titleEl) titleEl.textContent = data.title;
+        if (descEl) descEl.textContent = data.desc;
+
+        cards.forEach(function (c) {
+          c.classList.remove('border-2', 'border-primary');
+          c.classList.add('border', 'border-outline-variant');
+        });
+        card.classList.remove('border', 'border-outline-variant');
+        card.classList.add('border-2', 'border-primary');
+
+        var stageSection = document.getElementById('how-we-cook-video-section');
+        if (stageSection) {
+          stageSection.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }
+      }
+
+      card.addEventListener('click', selectClip);
+      card.addEventListener('keydown', function (e) {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          selectClip();
+        }
+      });
+    });
+  }
+
   function bootstrap() {
     initBackgroundVideo();
+    initClipCards();
     initPressBounce();
   }
 
