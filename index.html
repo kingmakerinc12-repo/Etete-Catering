@@ -585,58 +585,104 @@
 
       <!-- Switchable Video Clips / Process Gallery -->
       <section
-        class="max-w-7xl mx-auto px-gutter-lg py-12 lg:py-section border-t border-outline-variant flex flex-col gap-gutter-lg">
-        <div>
-          <span data-design-text-token="label-md" class="font-label text-label-md text-secondary uppercase">Kitchen
-            Stories</span>
-          <h2 data-design-text-token="headline-lg"
-            class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface">Select a Process Clip to
-            Watch</h2>
+        class="max-w-7xl mx-auto px-gutter-lg py-12 lg:py-section border-t border-outline-variant flex flex-col gap-gutter-md">
+        <style>
+          #stories-track { scrollbar-width: none; -ms-overflow-style: none; }
+          #stories-track::-webkit-scrollbar { display: none; }
+        </style>
+        <div class="flex items-end justify-between gap-gutter-md">
+          <div>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-secondary uppercase">OPERATIONAL TIMELINE · PROVEN &amp; SCALABLE</span>
+            <h2 data-design-text-token="headline-lg"
+              class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface">Select a Process Clip to Watch</h2>
+          </div>
+          <div class="flex items-center gap-gutter-xs shrink-0">
+            <button type="button" id="stories-prev" aria-label="Previous process clips"
+              class="w-10 h-10 rounded-full border border-outline-variant bg-surface-container-lowest hover:border-primary hover:text-primary flex items-center justify-center transition-colors duration-state-change cursor-pointer">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+            </button>
+            <button type="button" id="stories-next" aria-label="Next process clips"
+              class="w-10 h-10 rounded-full border border-outline-variant bg-surface-container-lowest hover:border-primary hover:text-primary flex items-center justify-center transition-colors duration-state-change cursor-pointer">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </button>
+          </div>
         </div>
 
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
-          <div role="button" tabindex="0" data-clip="checks" data-component-id="card-interactive-2"
+        <div id="stories-track" class="flex gap-gutter-lg overflow-x-auto py-3 px-1 items-stretch">
+          <div role="button" tabindex="0" data-clip="raw-prep" data-component-id="card-interactive-2"
             data-component-type="card" data-component-variant="interactive"
-            class="clip-card bg-surface-container-lowest border-2 border-primary rounded-lg overflow-hidden flex flex-col cursor-pointer transition-colors duration-state-change">
-            <img src="assets/images/stitch/how-we-cook/image_1.png" alt="Daily Quality Checks"
-              class="w-full h-44 object-cover">
+            class="clip-card shrink-0 w-full sm:w-[calc((100%-2rem)/2)] lg:w-[calc((100%-4rem)/3)] bg-surface-container-lowest border-2 border-primary rounded-lg overflow-hidden flex flex-col cursor-pointer transition-all duration-state-change ease-surface-enter hover:scale-[1.03] hover:shadow-md">
+            <img src="https://res.cloudinary.com/etete-catering/video/upload/so_0,f_auto,q_auto:eco,w_640/video_2026-12-14_10-30-04.jpg" alt="Raw Prep"
+              class="w-full h-44 object-cover" loading="lazy">
             <div class="p-gutter-lg flex flex-col gap-gutter-xs flex-1">
-              <span data-design-text-token="label-sm" class="font-mono text-label-sm text-primary tabular-nums">02:30 ·
-                Now Playing</span>
-              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Daily Quality
-                Checks</h3>
-              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">How our
-                health-control staff inspect raw grains, spices, and cooking lines every morning.</p>
+              <span data-design-text-token="label-sm" class="font-mono text-label-sm text-primary tabular-nums">02:00 AM · Now Playing</span>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Raw Prep</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Prep begins at 2:00 AM using our 5,000 kg washing/peeling unit and 1,000 kg/hr chopper to ready ingredients for the day’s cooking.</p>
             </div>
           </div>
 
-          <div role="button" tabindex="0" data-clip="injera" data-component-id="card-interactive-2"
+          <div role="button" tabindex="0" data-clip="injera-baking" data-component-id="card-interactive-2"
             data-component-type="card" data-component-variant="interactive"
-            class="clip-card bg-surface-container-lowest border border-outline-variant hover:border-primary rounded-lg overflow-hidden flex flex-col cursor-pointer transition-colors duration-state-change">
-            <img src="assets/images/stitch/how-we-cook/image_2.png" alt="Injera and Bread Craft"
-              class="w-full h-44 object-cover">
+            class="clip-card shrink-0 w-full sm:w-[calc((100%-2rem)/2)] lg:w-[calc((100%-4rem)/3)] bg-surface-container-lowest border border-outline-variant hover:border-primary rounded-lg overflow-hidden flex flex-col cursor-pointer transition-all duration-state-change ease-surface-enter hover:scale-[1.03] hover:shadow-md">
+            <img src="https://res.cloudinary.com/etete-catering/video/upload/so_0,f_auto,q_auto:eco,w_640/video_2026-12-14_10-30-09.jpg" alt="Injera &amp; Bread Baking"
+              class="w-full h-44 object-cover" loading="lazy">
             <div class="p-gutter-lg flex flex-col gap-gutter-xs flex-1">
               <span data-design-text-token="label-sm"
-                class="font-mono text-label-sm text-on-surface-variant tabular-nums">02:15 · Kitchen Story</span>
-              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Injera &amp; Bread
-                Craft</h3>
-              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Producing
-                20,000+ soft teff injera and 6,000+ loaves of daily bread with consistent texture.</p>
+                class="font-mono text-label-sm text-on-surface-variant tabular-nums">04:00 PM – 02:00 AM · Kitchen Story</span>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Injera &amp; Bread Baking</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Overnight baking runs from 4:00 PM to 2:00 AM, turning out 20,000+ soft teff injera and 6,000+ loaves of bread for the next day’s distribution.</p>
             </div>
           </div>
 
-          <div role="button" tabindex="0" data-clip="coldchain" data-component-id="card-interactive-2"
+          <div role="button" tabindex="0" data-clip="bulk-cooking" data-component-id="card-interactive-2"
             data-component-type="card" data-component-variant="interactive"
-            class="clip-card bg-surface-container-lowest border border-outline-variant hover:border-primary rounded-lg overflow-hidden flex flex-col cursor-pointer transition-colors duration-state-change">
-            <img src="assets/images/stitch/how-we-cook/image_3.png" alt="Cold Chain and Safe Delivery"
-              class="w-full h-44 object-cover">
+            class="clip-card shrink-0 w-full sm:w-[calc((100%-2rem)/2)] lg:w-[calc((100%-4rem)/3)] bg-surface-container-lowest border border-outline-variant hover:border-primary rounded-lg overflow-hidden flex flex-col cursor-pointer transition-all duration-state-change ease-surface-enter hover:scale-[1.03] hover:shadow-md">
+            <img src="https://res.cloudinary.com/etete-catering/video/upload/so_0,f_auto,q_auto:eco,w_640/video_2026-12-14_10-30-13.jpg" alt="Bulk Cooking"
+              class="w-full h-44 object-cover" loading="lazy">
             <div class="p-gutter-lg flex flex-col gap-gutter-xs flex-1">
               <span data-design-text-token="label-sm"
-                class="font-mono text-label-sm text-on-surface-variant tabular-nums">01:50 · Kitchen Story</span>
-              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Cold Chain &amp;
-                Safe Delivery</h3>
-              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Walk-in cold
-                storage and insulated transport linking our Dukem and Bishoftu hubs.</p>
+                class="font-mono text-label-sm text-on-surface-variant tabular-nums">02:00 AM – 10:30 AM · Kitchen Story</span>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Bulk Cooking</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Main dishes, rich stews, and side dishes are cooked in bulk across our production lines through 10:30 AM.</p>
+            </div>
+          </div>
+
+          <div role="button" tabindex="0" data-clip="packing" data-component-id="card-interactive-2"
+            data-component-type="card" data-component-variant="interactive"
+            class="clip-card shrink-0 w-full sm:w-[calc((100%-2rem)/2)] lg:w-[calc((100%-4rem)/3)] bg-surface-container-lowest border border-outline-variant hover:border-primary rounded-lg overflow-hidden flex flex-col cursor-pointer transition-all duration-state-change ease-surface-enter hover:scale-[1.03] hover:shadow-md">
+            <img src="https://res.cloudinary.com/etete-catering/video/upload/so_0,f_auto,q_auto:eco,w_640/video_2026-12-14_10-30-17.jpg" alt="Packing"
+              class="w-full h-44 object-cover" loading="lazy">
+            <div class="p-gutter-lg flex flex-col gap-gutter-xs flex-1">
+              <span data-design-text-token="label-sm"
+                class="font-mono text-label-sm text-on-surface-variant tabular-nums">Until 10:30 AM · Kitchen Story</span>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Packing</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Freshly prepared meals are portioned, sealed, and organized by bureau order directly from the cooking lines to lock in freshness.</p>
+            </div>
+          </div>
+
+          <div role="button" tabindex="0" data-clip="box-loading" data-component-id="card-interactive-2"
+            data-component-type="card" data-component-variant="interactive"
+            class="clip-card shrink-0 w-full sm:w-[calc((100%-2rem)/2)] lg:w-[calc((100%-4rem)/3)] bg-surface-container-lowest border border-outline-variant hover:border-primary rounded-lg overflow-hidden flex flex-col cursor-pointer transition-all duration-state-change ease-surface-enter hover:scale-[1.03] hover:shadow-md">
+            <img src="https://res.cloudinary.com/etete-catering/video/upload/so_0,f_auto,q_auto:eco,w_640/video_2026-12-14_10-30-21.jpg" alt="Insulated Box Loading"
+              class="w-full h-44 object-cover" loading="lazy">
+            <div class="p-gutter-lg flex flex-col gap-gutter-xs flex-1">
+              <span data-design-text-token="label-sm"
+                class="font-mono text-label-sm text-on-surface-variant tabular-nums">By 10:30 AM · Kitchen Story</span>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Insulated Box Loading</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Packed orders are loaded into 400 insulated boxes and staged for dispatch, wrapping up on schedule by 10:30 AM.</p>
+            </div>
+          </div>
+
+          <div role="button" tabindex="0" data-clip="delivery" data-component-id="card-interactive-2"
+            data-component-type="card" data-component-variant="interactive"
+            class="clip-card shrink-0 w-full sm:w-[calc((100%-2rem)/2)] lg:w-[calc((100%-4rem)/3)] bg-surface-container-lowest border border-outline-variant hover:border-primary rounded-lg overflow-hidden flex flex-col cursor-pointer transition-all duration-state-change ease-surface-enter hover:scale-[1.03] hover:shadow-md">
+            <img src="https://res.cloudinary.com/etete-catering/video/upload/so_0,f_auto,q_auto:eco,w_640/video_2026-12-14_10-37-00.jpg" alt="Delivery"
+              class="w-full h-44 object-cover" loading="lazy">
+            <div class="p-gutter-lg flex flex-col gap-gutter-xs flex-1">
+              <span data-design-text-token="label-sm"
+                class="font-mono text-label-sm text-on-surface-variant tabular-nums">11:00 AM – 11:45 AM · Kitchen Story</span>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Delivery</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Four custom food trucks complete multi-bureau deliveries between 11:00 AM and 11:45 AM—ahead of the 12:00 PM lunch bell.</p>
             </div>
           </div>
         </div>
@@ -791,8 +837,8 @@
                   </span>
                 </div>
                 <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
-                  Freshly baked morning loaves made with low-contact dough preparation and consistent portion weights for
-                  everyday routines.
+                  Freshly baked morning loaves made with low-contact dough preparation and consistent portion weights
+                  for everyday routines.
                 </p>
                 <p data-design-text-token="body-sm" class="font-body text-body-sm text-secondary">
                   Transparent everyday pricing · 6,000+ loaves daily

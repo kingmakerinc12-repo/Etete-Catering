@@ -194,9 +194,30 @@
     });
   }
 
+  function initStoriesCarousel() {
+    var track = document.getElementById('stories-track');
+    var prevBtn = document.getElementById('stories-prev');
+    var nextBtn = document.getElementById('stories-next');
+    if (!track || !prevBtn || !nextBtn) return;
+
+    function scrollByCard(direction) {
+      var firstCard = track.querySelector('.clip-card');
+      var step = firstCard ? firstCard.getBoundingClientRect().width + 24 : track.clientWidth * 0.8;
+      track.scrollBy({ left: direction * step, behavior: 'smooth' });
+    }
+
+    prevBtn.addEventListener('click', function () {
+      scrollByCard(-1);
+    });
+    nextBtn.addEventListener('click', function () {
+      scrollByCard(1);
+    });
+  }
+
   function bootstrap() {
     initBackgroundVideo();
     initClipCards();
+    initStoriesCarousel();
     initPressBounce();
   }
 
