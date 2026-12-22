@@ -198,26 +198,94 @@
     var track = document.getElementById('stories-track');
     var prevBtn = document.getElementById('stories-prev');
     var nextBtn = document.getElementById('stories-next');
-    if (!track || !prevBtn || !nextBtn) return;
+    if (!track) return;
 
-    function scrollByCard(direction) {
-      var firstCard = track.querySelector('.clip-card');
-      var step = firstCard ? firstCard.getBoundingClientRect().width + 24 : track.clientWidth * 0.8;
-      track.scrollBy({ left: direction * step, behavior: 'smooth' });
+    var originalCards = Array.prototype.slice.call(track.querySelectorAll('.clip-card'));
+    if (originalCards.length > 0) {
+      originalCards.slice(0, 3).forEach(function (card) {
+        var clone = card.cloneNode(true);
+        clone.removeAttribute('data-component-id');
+        clone.removeAttribute('data-component-type');
+        clone.removeAttribute('data-component-variant');
+        clone.setAttribute('data-clone', 'true');
+        track.appendChild(clone);
+      });
     }
 
-    prevBtn.addEventListener('click', function () {
-      scrollByCard(-1);
-    });
-    nextBtn.addEventListener('click', function () {
-      scrollByCard(1);
-    });
+    if (originalCards.length <= 1) return;
+
+    var total = originalCards.length;
+    var currentIndex = 0;
+    var animFrame = null;
+    var autoPaused = false;
+
+    function getStep() {
+      return originalCards[1].offsetLeft - originalCards[0].offsetLeft;
+    }
+
+    function animateTo(targetLeft, onDone) {
+      if (animFrame) cancelAnimationFrame(animFrame);
+      var startLeft = track.scrollLeft;
+      var delta = targetLeft - startLeft;
+      var duration = 500;
+      var startTime = null;
+      function stepFrame(ts) {
+        if (!startTime) startTime = ts;
+        var progress = Math.min((ts - startTime) / duration, 1);
+        var eased = progress < 0.5
+          ? 2 * progress * progress
+          : 1 - Math.pow(-2 * progress + 2, 2) / 2;
+        track.scrollLeft = startLeft + delta * eased;
+        if (progress < 1) {
+          animFrame = requestAnimationFrame(stepFrame);
+        } else {
+          animFrame = null;
+          if (onDone) onDone();
+        }
+      }
+      animFrame = requestAnimationFrame(stepFrame);
+    }
+
+    function scrollStories(dir) {
+      var step = getStep();
+      if (step <= 0) return;
+      if (dir > 0) {
+        currentIndex += 1;
+        animateTo(currentIndex * step, function () {
+          if (currentIndex >= total) {
+            currentIndex = 0;
+            track.scrollLeft = 0;
+          }
+        });
+      } else {
+        if (currentIndex <= 0) {
+          currentIndex = total;
+          track.scrollLeft = total * step;
+        }
+        currentIndex -= 1;
+        animateTo(currentIndex * step);
+      }
+    }
+
+    if (prevBtn) prevBtn.addEventListener('click', function () { scrollStories(-1); });
+    if (nextBtn) nextBtn.addEventListener('click', function () { scrollStories(1); });
+
+    track.addEventListener('mouseenter', function () { autoPaused = true; });
+    track.addEventListener('mouseleave', function () { autoPaused = false; });
+    track.addEventListener('focusin', function () { autoPaused = true; });
+    track.addEventListener('focusout', function () { autoPaused = false; });
+    track.addEventListener('touchstart', function () { autoPaused = true; }, { passive: true });
+    track.addEventListener('touchend', function () { autoPaused = false; }, { passive: true });
+
+    setInterval(function () {
+      if (!autoPaused) scrollStories(1);
+    }, 3000);
   }
 
   function bootstrap() {
     initBackgroundVideo();
-    initClipCards();
     initStoriesCarousel();
+    initClipCards();
     initPressBounce();
   }
 
