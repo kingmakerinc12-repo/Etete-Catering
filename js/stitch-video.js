@@ -114,23 +114,41 @@
     if (!cards.length || !stageVideo) return;
 
     var clips = {
-      checks: {
+      'raw-prep': {
         publicId: 'video_2026-12-14_10-30-04',
-        badge: 'Daily Quality Checks · 01:12',
-        title: 'Daily Health & Quality Checks',
-        desc: 'Automated and low-contact prep equipment reduces bare-hand handling across every batch, while dedicated food-safety staff verify ingredient freshness and cooking temperatures before dispatch.'
+        badge: '02:00 AM · Raw Prep',
+        title: 'Raw Prep',
+        desc: 'Prep begins at 2:00 AM using our 5,000 kg washing/peeling unit and 1,000 kg/hr chopper to ready ingredients for the day’s cooking.'
       },
-      injera: {
+      baking: {
         publicId: 'video_2026-12-14_10-30-09',
-        badge: 'Injera & Bread Craft · 00:39',
-        title: 'Injera & Bread Craft',
-        desc: 'Our bakers prepare over 20,000 soft teff injera and 6,000 loaves of bread daily using standardized fermentation, temperature-controlled baking, and hygienic cooling racks.'
+        badge: '04:00 PM – 02:00 AM · Baking',
+        title: 'Injera & Bread Baking',
+        desc: 'Overnight baking runs from 4:00 PM to 2:00 AM, turning out 20,000+ soft teff injera and 6,000+ loaves of bread for the next day’s distribution.'
       },
-      coldchain: {
+      'bulk-cooking': {
+        publicId: 'video_2026-12-14_10-30-13',
+        badge: '02:00 AM – 10:30 AM · Cooking',
+        title: 'Bulk Cooking',
+        desc: 'Main dishes, rich stews, and side dishes are cooked in bulk across our production lines through 10:30 AM.'
+      },
+      packing: {
+        publicId: 'video_2026-12-14_10-30-17',
+        badge: 'Until 10:30 AM · Packing',
+        title: 'Packing',
+        desc: 'Freshly prepared meals are portioned, sealed, and organized by bureau order directly from the cooking lines to lock in freshness.'
+      },
+      'box-loading': {
         publicId: 'video_2026-12-14_10-30-21',
-        badge: 'Cold Chain & Safe Delivery · 01:41',
-        title: 'Cold Chain & Safe Delivery',
-        desc: 'Walk-in cold rooms and insulated transport containers protect ingredients and prepared meals from our central kitchen to service points in Dukem and Bishoftu.'
+        badge: 'By 10:30 AM · Dispatch',
+        title: 'Insulated Box Loading',
+        desc: 'Packed orders are loaded into 400 insulated boxes and staged for dispatch, wrapping up on schedule by 10:30 AM.'
+      },
+      delivery: {
+        publicId: 'video_2026-12-14_10-37-00',
+        badge: '11:00 AM – 11:45 AM · Delivery',
+        title: 'Delivery',
+        desc: 'Four custom food trucks complete multi-bureau deliveries between 11:00 AM and 11:45 AM—ahead of the 12:00 PM lunch bell.'
       }
     };
 
